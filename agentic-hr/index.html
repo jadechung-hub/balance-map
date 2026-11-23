@@ -1,0 +1,60 @@
+<!-- ===== Agentic HR 허브 · 아임웹 코드 위젯용 (스코프 적용) ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Inter:wght@600;800&display=swap">
+<style>
+#ahr-hub{--ink:#1D1D1B;--muted:#5C5C57;--line:#CFCDC6;--paper:#F2F1ED;--sheet:#fff;--gold:#9A6E1A;--green:#1F4D3A;
+  font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);
+  padding:56px 20px 64px;line-height:1.6;text-align:left}
+#ahr-hub *{box-sizing:border-box}
+#ahr-hub .wrap{max-width:1080px;margin:0 auto}
+#ahr-hub .eyebrow{font:700 12px/1 "Inter",sans-serif;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+#ahr-hub h2{font-family:"Noto Sans KR",sans-serif;font-weight:900;font-size:34px;line-height:1.28;margin:14px 0 10px;letter-spacing:-.02em}
+#ahr-hub .lead{color:var(--muted);font-size:16px;margin:0 0 34px;max-width:760px}
+#ahr-hub .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#ahr-hub .card{display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);padding:26px 24px 22px;
+  text-decoration:none;color:inherit;transition:.18s;min-height:230px}
+#ahr-hub .card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:0 10px 28px rgba(29,29,27,.08)}
+#ahr-hub .tag{font:700 11px/1 "Inter",sans-serif;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+#ahr-hub .card h3{font-weight:800;font-size:20px;margin:0 0 10px;letter-spacing:-.01em}
+#ahr-hub .card p{color:var(--muted);font-size:14px;margin:0}
+#ahr-hub .go{margin-top:auto;padding-top:18px;font-weight:700;font-size:14px;color:var(--green);display:flex;align-items:center;gap:8px}
+#ahr-hub .go::after{content:"→";transition:.18s}
+#ahr-hub .card:hover .go::after{transform:translateX(4px)}
+#ahr-hub .note{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+#ahr-hub .note b{color:var(--ink)}
+@media (max-width:900px){#ahr-hub .grid{grid-template-columns:1fr 1fr}#ahr-hub h2{font-size:27px}}
+@media (max-width:640px){#ahr-hub{padding:40px 16px 48px}#ahr-hub .grid{grid-template-columns:1fr}#ahr-hub .card{min-height:0}}
+</style>
+<div id="ahr-hub">
+  <div class="wrap">
+    <p class="eyebrow">Agentic HR</p>
+    <h2>일하는 방식을 바꾸는 AI 에이전트</h2>
+    <p class="lead">리박스컨설팅의 Agentic HR 도구 모음입니다. 진단하고, 물어보고, 설계하세요.</p>
+
+    <div class="grid">
+      <a class="card" href="/ceo-diagnosis">
+        <span class="tag">Diagnosis</span>
+        <h3>CEO역량진단 리더십코칭</h3>
+        <p>5개 축으로 CEO 리더십 역량을 진단하고, 결과에 맞는 코칭 처방을 제안합니다. 결과지는 PDF로 저장할 수 있습니다.</p>
+        <span class="go">진단 시작하기</span>
+      </a>
+
+      <a class="card" href="/236">
+        <span class="tag">Agent</span>
+        <h3>HR Agent</h3>
+        <p>인사·조직 업무를 대화로 처리하는 HR 전용 에이전트. 제도 설계부터 자료 정리까지 함께합니다.</p>
+        <span class="go">HR Agent 열기</span>
+      </a>
+
+      <a class="card" href="https://masterplanrebox.pages.dev" target="_blank" rel="noopener">
+        <span class="tag">Master Plan</span>
+        <h3>조직관리 마스터플랜 에이전트</h3>
+        <p>조직 진단에서 실행 로드맵까지, 조직관리 마스터플랜을 단계별로 설계합니다.</p>
+        <span class="go">마스터플랜 열기</span>
+      </a>
+    </div>
+
+    <p class="note"><b>준비 중:</b> 자기점검 · 고객의 진짜문제 정의하기 프롬프트 · 평가 피드백 자가점검 도구도 이 페이지로 옮겨 올 예정입니다.</p>
+  </div>
+</div>
