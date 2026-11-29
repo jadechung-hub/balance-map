@@ -5,7 +5,9 @@
 <style>
 #ahr-hub{--ink:#1D1D1B;--muted:#5C5C57;--line:#CFCDC6;--paper:#F2F1ED;--sheet:#fff;--gold:#9A6E1A;--green:#1F4D3A;
   font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);
-  padding:56px 20px 64px;line-height:1.6;text-align:left}
+  padding:56px 20px 64px;line-height:1.6;text-align:left;
+  -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+#ahr-hub input,#ahr-hub textarea,#ahr-hub select,#ahr-hub option,#ahr-hub [contenteditable="true"],#ahr-hub [contenteditable=""]{-webkit-user-select:text!important;-moz-user-select:text!important;-ms-user-select:text!important;user-select:text!important}
 #ahr-hub *{box-sizing:border-box}
 #ahr-hub .wrap{max-width:1080px;margin:0 auto}
 #ahr-hub .eyebrow{font:700 12px/1 "Inter",sans-serif;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
@@ -23,6 +25,8 @@
 #ahr-hub .card:hover .go::after{transform:translateX(4px)}
 #ahr-hub .note{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
 #ahr-hub .note b{color:var(--ink)}
+#ahr-hub .cr{margin:14px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+#ahr-hub .cr b{color:var(--ink);font-weight:700}
 @media (max-width:900px){#ahr-hub .grid{grid-template-columns:1fr 1fr}#ahr-hub h2{font-size:27px}}
 @media (max-width:640px){#ahr-hub{padding:40px 16px 48px}#ahr-hub .grid{grid-template-columns:1fr}#ahr-hub .card{min-height:0}}
 </style>
@@ -56,5 +60,28 @@
     </div>
 
     <p class="note"><b>준비 중:</b> 자기점검 · 고객의 진짜문제 정의하기 프롬프트 · 평가 피드백 자가점검 도구도 이 페이지로 옮겨 올 예정입니다.</p>
+    <p class="cr">© 2026 <b>re:BOX Consulting</b>. All rights reserved. 무단 복제 및 전재를 금합니다.</p>
   </div>
 </div>
+
+<!-- 저작권 보호: #ahr-hub 영역 안에서만 우클릭·드래그·복사 차단 (입력 폼·링크 클릭은 정상, 페이지의 다른 영역은 건드리지 않음) -->
+<script>(function(){"use strict";
+var hub=document.getElementById("ahr-hub");if(!hub)return;
+var EDITABLE='input,textarea,select,option,[contenteditable=""],[contenteditable="true"]';
+function el(n){return n&&(n.nodeType===1?n:n.parentElement);}
+function editable(n){var e=el(n);while(e){if(e.matches&&e.matches(EDITABLE))return true;e=e.parentElement;}return false;}
+function inHub(n){var e=el(n);return !!(e&&(e===hub||hub.contains(e)));}
+function selNode(){try{var s=window.getSelection&&window.getSelection();return s&&s.anchorNode;}catch(e){return null;}}
+function stop(e){e.preventDefault();e.stopPropagation();}
+hub.addEventListener("contextmenu",function(e){if(editable(e.target))return;stop(e);},true);
+hub.addEventListener("selectstart",function(e){if(editable(e.target))return;stop(e);},true);
+hub.addEventListener("dragstart",function(e){if(editable(e.target))return;stop(e);},true);
+hub.addEventListener("copy",function(e){if(editable(e.target)||editable(selNode()))return;stop(e);},true);
+hub.addEventListener("cut",function(e){if(editable(e.target))return;stop(e);},true);
+document.addEventListener("keydown",function(e){
+  if(!(inHub(e.target)||inHub(document.activeElement)||inHub(selNode())))return;
+  var k=(e.key||"").toLowerCase(),mod=e.ctrlKey||e.metaKey;
+  if(e.key==="F12"||(mod&&e.shiftKey&&(k==="i"||k==="j"||k==="c"))||(mod&&(k==="u"||k==="s"||k==="p"))){stop(e);return;}
+  if(mod&&(k==="c"||k==="x")){if(editable(e.target)||editable(document.activeElement)||editable(selNode()))return;stop(e);}
+},true);
+})();</script>

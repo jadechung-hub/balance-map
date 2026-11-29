@@ -485,6 +485,14 @@ section.full.dark .lnk{border-bottom-color:#1B1B18 !important}
 .fs::after{content:"";position:absolute;right:-7px;top:18px;width:12px;height:12px;background:var(--paper);border-top:2px solid var(--ink);border-right:2px solid var(--ink);transform:rotate(45deg)}
 .fs:last-child::after{display:none}
 @media (max-width:700px){.flow{grid-template-columns:1fr}.fs{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:12px 0}.fs::after{display:none}}
+/* 저작권 보호: 본문 드래그·복사 방지. 입력 폼은 정상 사용(선택·타이핑·붙여넣기) */
+body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,option,[contenteditable="true"],[contenteditable=""]{-webkit-user-select:text!important;-moz-user-select:text!important;-ms-user-select:text!important;user-select:text!important}
+/* 하단 저작권 표기 */
+.foot{max-width:860px;margin:26px auto 0;padding:16px 2px 4px;border-top:1px solid var(--line);color:var(--muted);font-size:11.5px;line-height:1.6;display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
+.foot .cr{color:var(--ink);font-weight:600}
+.foot .cr b{font-weight:800}
+@media print{.foot{margin-top:18px}}
 </style>
 </head>
 <body>
@@ -499,6 +507,10 @@ section.full.dark .lnk{border-bottom-color:#1B1B18 !important}
 </div></header>
 <main class="wrap view" id="main"></main>
 <div id="toast" class="toast" hidden></div>
+<footer class="foot">
+  <span class="cr">© 2026 <b>re:BOX Consulting</b>. All rights reserved.</span>
+  <span>무단 복제 및 전재를 금합니다.</span>
+</footer>
 
 <script>
 /*LOGIC_START*/
@@ -1421,5 +1433,23 @@ document.addEventListener("input",e=>{
 render();
 </script>
 <script>(function(){try{if(window!==window.parent||window.location.protocol==="about:"||window.location.protocol==="blob:"){var w=document.createElement("div");w.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;background:#B85042;color:#fff;padding:12px 16px;font-weight:bold;text-align:center;font-size:14px;line-height:1.5";w.innerHTML="⚠ 미리보기 상태에서는 PDF 다운로드가 작동하지 않을 수 있습니다.<br>파일을 바탕화면 등에 <b>내려받아</b> 직접 열어 주세요.";document.body.appendChild(w);document.body.style.paddingTop="60px";}}catch(e){}})();</script>
+<!-- 저작권 보호: 우클릭·드래그·복사·개발자도구 단축키 차단 (입력 폼·링크 클릭은 정상) -->
+<script>(function(){"use strict";
+var EDITABLE='input,textarea,select,option,[contenteditable=""],[contenteditable="true"]';
+function editable(n){var e=n&&(n.nodeType===1?n:n.parentElement);while(e){if(e.matches&&e.matches(EDITABLE))return true;e=e.parentElement;}return false;}
+function selNode(){try{var s=window.getSelection&&window.getSelection();return s&&s.anchorNode;}catch(e){return null;}}
+var last=0;
+function warn(){var now=Date.now();if(now-last<1400)return;last=now;try{if(typeof window.toast==="function")window.toast("저작권 보호를 위해 복사·드래그를 제한하고 있습니다.");}catch(e){}}
+document.addEventListener("contextmenu",function(e){if(editable(e.target))return;e.preventDefault();warn();},true);
+document.addEventListener("selectstart",function(e){if(editable(e.target))return;e.preventDefault();},true);
+document.addEventListener("dragstart",function(e){if(editable(e.target))return;e.preventDefault();},true);
+document.addEventListener("copy",function(e){if(editable(e.target)||editable(selNode()))return;e.preventDefault();warn();},true);
+document.addEventListener("cut",function(e){if(editable(e.target))return;e.preventDefault();warn();},true);
+document.addEventListener("keydown",function(e){
+  var k=(e.key||"").toLowerCase(),mod=e.ctrlKey||e.metaKey;
+  if(e.key==="F12"||(mod&&e.shiftKey&&(k==="i"||k==="j"||k==="c"))||(mod&&(k==="u"||k==="s"||k==="p"))){e.preventDefault();e.stopPropagation();warn();return;}
+  if(mod&&(k==="c"||k==="x")){if(editable(e.target)||editable(document.activeElement)||editable(selNode()))return;e.preventDefault();e.stopPropagation();warn();}
+},true);
+})();</script>
 </body>
 </html>
