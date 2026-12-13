@@ -29,10 +29,12 @@
 #rbx-fam-root .rf-d{font-size:13px;font-weight:500;color:#555;line-height:1.45;min-height:38px}
 @media(max-width:900px){
 #rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2,#rbx-fam-root .rf-g1{grid-template-columns:repeat(2,1fr);max-width:100%}
+#rbx-fam-root .rf-g1{grid-template-columns:1fr;max-width:calc(50% - 12px);margin-left:auto;margin-right:auto}
 #rbx-fam-root .rf-t{font-size:26px}
 }
 @media(max-width:550px){
 #rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2,#rbx-fam-root .rf-g1{grid-template-columns:1fr}
+#rbx-fam-root .rf-g1{max-width:100%}
 #rbx-fam-root .rf-t{font-size:23px}
 #rbx-fam-root .rf-h{margin-bottom:32px}
 }
