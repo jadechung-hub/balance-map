@@ -1,27 +1,43 @@
-/* re:BOX Family 15 · EN · 2026-12-13 */
+/* re:BOX Family · EN · 2026-12-13 */
 (function(){
 var d=document;
 if(d.getElementById('rbx-fam-root'))return;
 if(location.pathname.indexOf('/family')<0)return;
 if(location.pathname.indexOf('/admin')>=0)return;
-var H=['RE:BOX LEADERSHIP &amp; CONSULTING TEAM','re:BOX Family','A dedicated team of HR experts and AI agents working together for our clients.'];
-var D='FOUNDER &amp; CEO|Dr. Jade Chung|Managing Partner|https://cdn.imweb.me/thumbnail/20251014/ab775b3cc11d6.jpg;;VICE PRESIDENT|Sangwon Ahn|Head of Strategy &amp; Research|https://cdn.imweb.me/thumbnail/20220302/52518f1125876.png;;EXECUTIVE PARTNER|Jungim Jang|HR Consulting Partner|https://cdn.imweb.me/thumbnail/20220302/83498e0a8d3b4.png;;EXECUTIVE PARTNER|Eunyoung Choi|HR Consulting Partner|https://cdn.imweb.me/thumbnail/20261124/8bb9fc943b893.jpg;;MANAGING CONSULTANT|Suhyun Lee|Senior HR Consultant|https://cdn.imweb.me/thumbnail/20241008/9cbb3932a782a.jpg;;CONSULTANT|Hamin Kim|Design &amp; Planning|https://cdn.imweb.me/thumbnail/20261124/c52878d650533.jpg;;CONSULTANT|Jihyun Bae|Design &amp; Planning|https://cdn.imweb.me/thumbnail/20261124/1629ede7d6256.jpg##CHIEF OF STAFF AI|Susan|Chief Strategy &amp; Executive Briefing|https://jadechung-hub.github.io/balance-map/assets/ai-team/susan.jpg;;CRM &amp; AUTOMATION AI|Mark|CRM &amp; Automation Studio Ops|https://jadechung-hub.github.io/balance-map/assets/ai-team/mark.jpg;;RESEARCH &amp; DATA OPS AI|Mac|Research, Data Ops &amp; Systems|https://jadechung-hub.github.io/balance-map/assets/ai-team/mac.jpg;;MEDIA &amp; RESEARCH AI|Reid|Head of Media &amp; Global HR Research|https://jadechung-hub.github.io/balance-map/assets/ai-team/reid.jpg;;DESIGN &amp; DIAGNOSTICS AI|Andre|Design &amp; Org Diagnostics Architecture|https://jadechung-hub.github.io/balance-map/assets/ai-team/andre.jpg;;STRATEGY ANALYTICS AI|Jack|Strategy Analytics &amp; Client Intelligence|https://jadechung-hub.github.io/balance-map/assets/ai-team/jack.jpg;;WEB ARCHITECT AI|Oi Kim|Web Architecture &amp; Channel Operations|https://jadechung-hub.github.io/balance-map/assets/ai-team/oi.jpg;;SECURITY &amp; DATA GOVERNANCE AI|Sam Kim|Head of Security &amp; Data Information|https://jadechung-hub.github.io/balance-map/assets/ai-team/sam.jpg';
-var P=D.split('##'),PP=P[0].split(';;'),AA=P[1].split(';;');
-function cd(s,ai){
- var p=s.split('|'),n=p[1],alt=n.replace(/<[^>]+>/g,'');
- return '<div class="rf-c'+(ai?' rf-ai':'')+'"><div class="rf-p">'
-  +(ai?'<span class="rf-b">AI AGENT</span>':'')
-  +'<img src="'+p[3]+'" alt="'+alt+'"></div><div class="rf-i">'
-  +'<div class="rf-r">'+p[0]+'</div><div class="rf-n">'+n+'</div>'
-  +'<div class="rf-d">'+(p[2]?p[2]:'\u00a0')+'</div></div></div>';
+var H={h:['RE:BOX LEADERSHIP &amp; CONSULTING TEAM','re:BOX Family','A dedicated team of HR experts and AI agents working together for our clients.'],mo:'View profile'};
+var D='FOUNDER &amp; CEO|Dr. Jade Chung|Managing Partner|https://cdn.imweb.me/thumbnail/20251014/ab775b3cc11d6.jpg;;VICE PRESIDENT|Sangwon Ahn|Head of Strategy &amp; Research|https://cdn.imweb.me/thumbnail/20220302/52518f1125876.png;;EXECUTIVE PARTNER|Jungim Jang|HR Consulting Partner|https://cdn.imweb.me/thumbnail/20220302/83498e0a8d3b4.png;;EXECUTIVE PARTNER|Eunyoung Choi|HR Consulting Partner|https://cdn.imweb.me/thumbnail/20261124/8bb9fc943b893.jpg;;MANAGING CONSULTANT|Suhyun Lee|Senior HR Consultant|https://cdn.imweb.me/thumbnail/20241008/9cbb3932a782a.jpg;;CONSULTANT|Hamin Kim|Design &amp; Planning|https://cdn.imweb.me/thumbnail/20261124/c52878d650533.jpg;;CONSULTANT|Jihyun Bae|Design &amp; Planning|https://cdn.imweb.me/thumbnail/20261124/1629ede7d6256.jpg##CHIEF OF STAFF AI|Susan|Chief Strategy &amp; Executive Briefing|https://jadechung-hub.github.io/balance-map/assets/ai-team/susan.jpg;;CRM &amp; AUTOMATION AI|Mark|CRM &amp; Automation Studio Ops|https://jadechung-hub.github.io/balance-map/assets/ai-team/mark.jpg;;RESEARCH &amp; DATA OPS AI|Mac|Research, Data Ops &amp; Systems|https://jadechung-hub.github.io/balance-map/assets/ai-team/mac.jpg;;MEDIA &amp; RESEARCH AI|Reid|Head of Media &amp; Global HR Research|https://jadechung-hub.github.io/balance-map/assets/ai-team/reid.jpg;;DESIGN &amp; DIAGNOSTICS AI|Andre|Design &amp; Org Diagnostics Architecture|https://jadechung-hub.github.io/balance-map/assets/ai-team/andre.jpg;;STRATEGY ANALYTICS AI|Jack|Strategy Analytics &amp; Client Intelligence|https://jadechung-hub.github.io/balance-map/assets/ai-team/jack.jpg;;WEB ARCHITECT AI|Oi Kim|Web Architecture &amp; Channel Operations|https://jadechung-hub.github.io/balance-map/assets/ai-team/oi.jpg;;SECURITY &amp; DATA GOVERNANCE AI|Sam Kim|Head of Security &amp; Data Information|https://jadechung-hub.github.io/balance-map/assets/ai-team/sam.jpg##PERFORMANCE · OKR · BSC|Brett Knowles|Co-founder of BSC &amp; OKR · CEO, PM2 Consulting (USA)|https://jadechung-hub.github.io/balance-map/assets/partner/brett.jpg|m202204205b17d62c98c25;;GLOBAL HR RESEARCH|Lisbeth Claus|Professor Emerita, Willamette University|https://jadechung-hub.github.io/balance-map/assets/partner/lisbeth.jpg|m20220616e6a430d43c01d;;HR SERVICES|Erin M. Ellis|HR Services|https://jadechung-hub.github.io/balance-map/assets/partner/erin.jpg|m20220420495f9038f5119;;PROJECT MANAGEMENT|Kwang-Wook Ahn|Project Management Partner|https://jadechung-hub.github.io/balance-map/assets/partner/kwanguk.jpg|m2022042056737c2001a86;;EXECUTIVE EDUCATION|Erika Migliaccio|Silicon Valley Executive Education Strategist (USA)|https://jadechung-hub.github.io/balance-map/assets/partner/erika.jpg|m20220420c9cfcc68e87f1;;ACADEMIA · LEADERSHIP|Grant Hansen|Professor, Cornell University|https://jadechung-hub.github.io/balance-map/assets/partner/grant.jpg|m2022042021461877c3288;;AGILE ORGANIZATION|Sean Xiao|Agile Organization Development Specialist (China)|https://jadechung-hub.github.io/balance-map/assets/partner/sean.jpg|m2022042011b2ec0663cfd;;UNCONSCIOUS BIAS|Jimbo Clark|Unconscious Bias Education Specialist (USA)|https://jadechung-hub.github.io/balance-map/assets/partner/jimbo.jpg|m20220420cf93f955c2ab0;;GAMIFICATION|James Bishop|Gamification Expert (Hong Kong)|https://jadechung-hub.github.io/balance-map/assets/partner/james.jpg|m20220420888aadb3957e3;;LEAN · AI PROJECT|Daniel Tando|Lean &amp; AI Project Expert|https://jadechung-hub.github.io/balance-map/assets/partner/daniel.jpg|m20220420770f1e47887c9;;VISUAL FACILITATION|Tim Hamons|Visual Curation Master|https://jadechung-hub.github.io/balance-map/assets/partner/tim.jpg|m2022042041c19635fa95a;;THINKING · FACILITATION|Chris Chew|Founder &amp; CEO, ThinkE LLP|https://jadechung-hub.github.io/balance-map/assets/partner/chris.jpg|m202204204322400395a92;;WOMEN&#39;S LEADERSHIP|Kimberly Faith|Women&#39;s Leadership Expert (USA)|https://jadechung-hub.github.io/balance-map/assets/partner/kfaith.jpg|m202204200779cf25d14c4;;CO-CREATION|Kimberly Kleiman-Lee|Co-creation Curator (USA)|https://jadechung-hub.github.io/balance-map/assets/partner/kkl.jpg|m2022042075b62199c77d7';
+var PARENT='m2022042027fcd3603b032';
+var G=D.split('##'),PP=G[0].split(';;'),AA=G[1].split(';;'),TT=G[2].split(';;');
+function cd(s,kind){
+ var p=s.split('|'),n=p[1],alt=n.replace(/<[^>]+>/g,''),cls='rf-c',badge='';
+ if(kind===1){cls+=' rf-ai';badge='<span class="rf-b">AI AGENT</span>';}
+ if(kind===2){cls+=' rf-pt';badge='<span class="rf-b">GLOBAL PARTNER</span>';}
+ var c=d.createElement('div');
+ c.className=cls;
+ c.innerHTML='<div class="rf-p">'+badge+'<img src="'+p[3]+'" alt="'+alt+'"></div>'
+  +'<div class="rf-i"><div class="rf-r">'+p[0]+'</div><div class="rf-n">'+n+'</div>'
+  +'<div class="rf-d">'+(p[2]?p[2]:'\u00a0')+'</div></div>';
+ if(kind===2&&p[4]&&H.mo){
+  c.className+=' is-link';
+  c.setAttribute('role','button');
+  c.setAttribute('tabindex','0');
+  c.setAttribute('title',H.mo);
+  c.addEventListener('click',function(){ if(window.SITE&&window.SITE.openModalMenu)window.SITE.openModalMenu(p[4],PARENT); });
+  c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();} });
+ }
+ return c;
 }
-function blk(a,ai){var o=[],i;for(i=0;i<a.length;i++)o.push(cd(a[i],ai));return o.join('');}
-var html='<div class="rf-w"><div class="rf-h"><div class="rf-e">'+H[0]+'</div>'
- +'<div class="rf-t">'+H[1]+'</div><div class="rf-s">'+H[2]+'</div></div>'
- +'<div class="rf-g">'+blk(PP.slice(0,4),0)+'</div>'
- +'<div class="rf-g rf-g3">'+blk(PP.slice(4),0)+'</div>'
- +'<div class="rf-g">'+blk(AA.slice(0,4),1)+'</div>'
- +'<div class="rf-g">'+blk(AA.slice(4),1)+'</div></div>';
+function rows(list,kind){
+ var box=d.createElement('div'),i,j,chunk,g;
+ for(i=0;i<list.length;i+=4){
+  chunk=list.slice(i,i+4);
+  g=d.createElement('div');
+  g.className='rf-g'+(chunk.length===3?' rf-g3':(chunk.length===2?' rf-g2':''));
+  for(j=0;j<chunk.length;j++)g.appendChild(cd(chunk[j],kind));
+  box.appendChild(g);
+ }
+ return box;
+}
 var ids=['s2022030265120dc60ea7b','s20220420b38066b699f7e'],n=0;
 function run(){
  var sec=null,i;
@@ -39,7 +55,15 @@ function run(){
  var ins=sec.querySelector('main .inside')||sec.querySelector('.inside');
  if(!ins)return;
  ins.innerHTML='';
- var w=d.createElement('div');w.id='rbx-fam-root';w.innerHTML=html;
+ var w=d.createElement('div');w.id='rbx-fam-root';w.className='rf-w';
+ var hd=d.createElement('div');
+ hd.className='rf-h';
+ hd.innerHTML='<div class="rf-e">'+H.h[0]+'</div><div class="rf-t">'+H.h[1]+'</div>'
+  +'<div class="rf-s">'+H.h[2]+'</div>';
+ w.appendChild(hd);
+ w.appendChild(rows(PP,0));
+ w.appendChild(rows(AA,1));
+ w.appendChild(rows(TT,2));
  ins.appendChild(w);
  d.documentElement.setAttribute('data-rbx-fam','ok');
 }
