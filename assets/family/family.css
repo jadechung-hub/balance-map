@@ -1,4 +1,4 @@
-/* re:BOX Family · 멤버 7 + AI 8 + 글로벌 파트너 · 2026-12-13 */
+/* re:BOX Family · 멤버 9 + AI 8 + 글로벌 파트너 · 2026-12-14 */
 #rbx-fam-root{max-width:1080px;margin:0 auto;padding:0;color:#1a1a1a;font-family:"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 #rbx-fam-root *{box-sizing:border-box}
 #rbx-fam-root .rf-h{text-align:center;margin:0 0 46px}
@@ -8,6 +8,7 @@
 #rbx-fam-root .rf-g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:0 auto 24px}
 #rbx-fam-root .rf-g3{grid-template-columns:repeat(3,1fr);max-width:810px}
 #rbx-fam-root .rf-g2{grid-template-columns:repeat(2,1fr);max-width:528px}
+#rbx-fam-root .rf-g1{grid-template-columns:minmax(0,252px);justify-content:center}
 #rbx-fam-root .rf-c{background:#fff;border:1px solid #e8e5de;border-top:4px solid #092d25;border-radius:6px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.03);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;text-decoration:none;color:inherit}
 #rbx-fam-root .rf-c:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(9,45,37,.09)}
 #rbx-fam-root .rf-ai{border-top-color:#8c6d23}
@@ -27,11 +28,11 @@
 #rbx-fam-root .rf-n .rf-pd{font-size:13px;font-weight:600;color:#666;letter-spacing:0}
 #rbx-fam-root .rf-d{font-size:13px;font-weight:500;color:#555;line-height:1.45;min-height:38px}
 @media(max-width:900px){
-#rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2{grid-template-columns:repeat(2,1fr);max-width:100%}
+#rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2,#rbx-fam-root .rf-g1{grid-template-columns:repeat(2,1fr);max-width:100%}
 #rbx-fam-root .rf-t{font-size:26px}
 }
 @media(max-width:550px){
-#rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2{grid-template-columns:1fr}
+#rbx-fam-root .rf-g,#rbx-fam-root .rf-g3,#rbx-fam-root .rf-g2,#rbx-fam-root .rf-g1{grid-template-columns:1fr}
 #rbx-fam-root .rf-t{font-size:23px}
 #rbx-fam-root .rf-h{margin-bottom:32px}
 }
