@@ -1,4 +1,4 @@
-/* re:BOX Family · KR · 2026-12-14 */
+/* re:BOX Family · KR · 2026-12-15 */
 (function(){
 var d=document;
 if(d.getElementById('rbx-fam-root'))return;
@@ -27,16 +27,11 @@ function cd(s,kind){
  }
  return c;
 }
-function rows(list,kind){
- var box=d.createElement('div'),i,j,chunk,g;
- for(i=0;i<list.length;i+=4){
-  chunk=list.slice(i,i+4);
-  g=d.createElement('div');
-  g.className='rf-g'+(chunk.length===3?' rf-g3':(chunk.length===2?' rf-g2':(chunk.length===1?' rf-g1':'')));
-  for(j=0;j<chunk.length;j++)g.appendChild(cd(chunk[j],kind));
-  box.appendChild(g);
- }
- return box;
+function grid(){
+ var g=d.createElement('div'),a=[[PP,0],[AA,1],[TT,2]],i,j;
+ g.className='rf-g';
+ for(i=0;i<a.length;i++)for(j=0;j<a[i][0].length;j++)g.appendChild(cd(a[i][0][j],a[i][1]));
+ return g;
 }
 var ids=['s2022030265120dc60ea7b','s20220420b38066b699f7e'],n=0;
 function run(){
@@ -61,9 +56,7 @@ function run(){
  hd.innerHTML='<div class="rf-e">'+H.h[0]+'</div><div class="rf-t">'+H.h[1]+'</div>'
   +'<div class="rf-s">'+H.h[2]+'</div>';
  w.appendChild(hd);
- w.appendChild(rows(PP,0));
- w.appendChild(rows(AA,1));
- w.appendChild(rows(TT,2));
+ w.appendChild(grid());
  ins.appendChild(w);
  d.documentElement.setAttribute('data-rbx-fam','ok');
 }
