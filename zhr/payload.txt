@@ -1,0 +1,856 @@
+<!-- Z-HR 인사 전문가 자격과정 1기 · 아임웹 코드 위젯 (본문) · 2026-12-18 -->
+<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.css">
+<div class="hz-root">
+<header class="hz-nav" id="hz-nav">
+  <div class="hz-nav__in">
+    <a class="hz-nav__logo" href="#hz-top" aria-label="Z-HR HR전문가 자격과정">
+      <img class="hz-mark" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_mark.png" alt="Z-HR">
+      <span class="hz-lock"><b>Z-HR</b><span>HR 전문가 자격과정 · 1기</span></span>
+      <span class="hz-div" aria-hidden="true"></span>
+      <span class="hz-co">한국인사관리협회 × re:BOX Consulting</span>
+    </a>
+    <nav class="hz-nav__menu" aria-label="주요 섹션">
+      <a href="#hz-change"><i>01</i>변화와 배경</a>
+      <a href="#hz-cert"><i>02</i>결과물</a>
+      <a href="#hz-method"><i>03</i>가르치는 방식</a>
+      <a href="#hz-trust"><i>04</i>운영사</a>
+      <a href="#hz-apply"><i>05</i>모집·신청</a>
+    </nav>
+    <div class="hz-nav__cta">
+      <a class="hz-btn hz-btn--primary" href="#hz-apply">1기 모집 요강 <span class="hz-arw">→</span></a>
+    </div>
+    <button class="hz-nav__burger" id="hz-burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="hz-nav-m">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="hz-nav__m" id="hz-nav-m">
+    <a href="#hz-change"><i>01</i>변화와 배경</a>
+    <a href="#hz-cert"><i>02</i>결과물</a>
+    <a href="#hz-method"><i>03</i>가르치는 방식</a>
+    <a href="#hz-trust"><i>04</i>운영사</a>
+    <a href="#hz-apply"><i>05</i>모집·신청</a>
+  </div>
+</header>
+
+<section class="hz-hero" id="hz-top">
+  <div class="hz-hero__in">
+    <div class="hz-ribbon">
+      <div class="hz-ribbon__l">
+        <img class="hz-kpi" src="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo_white.png" alt="한국인사관리협회">
+        <span class="hz-x">×</span>
+        <img class="hz-rbx" src="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark_white.png" alt="re:BOX Consulting">
+        <span class="hz-ribbon__txt">공동 주최 · 공동 인증</span>
+      </div>
+      <div class="hz-ribbon__r">
+        <span class="hz-ribbon__meta">2027. 3. 5 개강 · 정원 15명 내외</span>
+      </div>
+    </div>
+
+    <div class="hz-hero__grid">
+      <div class="hz-hero__copy">
+        <span class="hz-hero__eyebrow">HR 전문가 자격과정 Z-HR · 1기</span>
+        <h1>인사 전문가로서,<span class="hz-line2">커리어에 점을 찍다<span class="hz-period">.</span></span></h1>
+        <p class="hz-hero__sub">
+          A부터 Z까지, AI 시대의 HR을 직접 설계하고 고객 앞에서 증명하는 컨설턴트 자격제도.
+          <b>한국인사관리협회와 리박스컨설팅</b>이 함께 만들고, 두 기관이 함께 인증합니다.
+        </p>
+        <p class="hz-hero__punch">이론이 아니라, 현장에서 통하는 증명.</p>
+        <div class="hz-hero__cta">
+          <a class="hz-btn hz-btn--gold hz-btn--lg" href="#hz-apply">1기 모집 요강 <span class="hz-arw">→</span></a>
+          <a class="hz-hero__link" href="#hz-cert">10개월 뒤 손에 쥐는 것 먼저 보기</a>
+        </div>
+      </div>
+
+      <div class="hz-hero__filmwrap">
+        <figure class="hz-film" id="hz-film" data-mode="loop">
+          <video id="hz-hero-video" autoplay muted playsinline loop preload="auto"
+                 poster="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_poster.jpg">
+            <source id="hz-hero-src" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_z_loop.mp4" type="video/mp4">
+            브라우저가 동영상을 재생할 수 없습니다. <a href="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_z_loop.mp4">영상 파일 열기</a>
+          </video>
+          <div class="hz-film__bar">
+            <button class="hz-film__btn" id="hz-v-play" type="button" aria-pressed="true">일시정지</button>
+            <button class="hz-film__btn" id="hz-v-sound" type="button" aria-pressed="false">소리 켜기</button>
+            <button class="hz-film__btn" id="hz-v-again" type="button">다시보기</button>
+            <span class="hz-film__time" id="hz-v-time">00:04 루프</span>
+          </div>
+        </figure>
+        <div class="hz-film__foot">
+          <p class="hz-film__cap">Z는 A부터 Z까지 HR 전 영역, 점은 커리어의 결정적 한 지점.</p>
+          <button class="hz-film__more" id="hz-film-full" type="button">오프닝 필름 전체 13초</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hz-hero__stats">
+    <div class="hz-in">
+      <div class="hz-c"><div class="hz-n">3대 자격</div><div class="hz-l">Z-HRM · Z-HRD · Z-HRBP</div></div>
+      <div class="hz-c"><div class="hz-n">20회 <em>커리큘럼</em></div><div class="hz-l">10차수 40시간 + 포트폴리오 코칭 10회</div></div>
+      <div class="hz-c"><div class="hz-n">10건<em>+</em> 포트폴리오</div><div class="hz-l">고객 과제로 남는 실전 기록</div></div>
+      <div class="hz-c"><div class="hz-n">15명 <em>1기</em></div><div class="hz-l">소수 정예 · 2027.3.5 개강</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-section" id="hz-change">
+  <div class="hz-wrap">
+    <div class="hz-split">
+      <aside class="hz-split__side">
+        <div class="hz-split__sticky">
+          <span class="hz-part"><b>01</b>변화와 배경 · The Shift</span>
+          <h2 class="hz-h2">AI가 가져간 절반,<br>남은 절반은 <em>설계하는 사람</em>의 몫.</h2>
+          <p class="hz-lead">글로벌 6개 모델과 4개 리서치가 같은 방향을 가리킵니다. HR은 프로세스를 운영하던 자리에서, 스킬 중심 인재관리와 인간–AI 협업 구조를 설계하는 자리로 옮겨 갑니다.</p>
+
+          <div class="hz-figures">
+            <div class="hz-figure"><b>50<em>%</em></b><div><span>2030년까지 HR 업무의 절반을 AI가 자동화·관리</span><small>Gartner, The Future HR Skills for 2027 (©2026)</small></div></div>
+            <div class="hz-figure"><b>2<em>/3</em></b><div><span>HR 프로세스의 약 2/3가 자동화 가능</span><small>McKinsey HR Monitor 2026.06</small></div></div>
+            <div class="hz-figure"><b>0~6<em>%p</em></b><div><span>가능성과 실제 도입 사이의 간격</span><small>McKinsey, HR’s dual mandate in the AI era</small></div></div>
+            <div class="hz-figure"><b>7<em>/10</em></b><div><span>경영진이 꼽은 향후 3년 경쟁 전략 1위 — 빠르고 민첩한 적응</span><small>Deloitte 2026 Global Human Capital Trends</small></div></div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="hz-split__main">
+        <div class="hz-block hz-diag" id="hz-diag">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">3초 HR 직무 진단</h3>
+            <p class="hz-small">내 자리와 가장 가까운 직무를 누르면 이 자리에서 바로 판정이 바뀝니다. 6개 모델 판정표의 8개 직무를 그대로 옮겼습니다.</p>
+          </div>
+
+          <div class="hz-diag__pick" role="group" aria-label="HR 직무 선택">
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="chro"><span class="hz-diag__no">01</span><b>CHRO</b><span class="hz-diag__tag hz-tg--grow">역할증대</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="hrbp"><span class="hz-diag__no">02</span><b>HRBP</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
+            <button class="hz-diag__btn is-on" type="button" aria-pressed="true" data-diag="recruit"><span class="hz-diag__no">03</span><b>채용 담당</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="reward"><span class="hz-diag__no">04</span><b>총보상</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="learning"><span class="hz-diag__no">05</span><b>교육·조직개발</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="ops"><span class="hz-diag__no">06</span><b>HR 운영·서비스</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="labor"><span class="hz-diag__no">07</span><b>노사관계</b><span class="hz-diag__tag hz-tg--grow">역할증대</span></button>
+            <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="generalist"><span class="hz-diag__no">08</span><b>HR 제너럴리스트</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
+          </div>
+
+          <div class="hz-diag__panel" id="hz-diag-panel" aria-live="polite">
+            <div class="hz-diag__c hz-diag__c--verdict is-rep" id="hz-diag-verdict">
+              <span class="hz-k">AI 영향도 · 판정</span>
+              <p class="hz-diag__jd"><b id="hz-diag-j">역할대체</b><em id="hz-diag-en">Skill Replace</em></p>
+              <p class="hz-diag__meaning" id="hz-diag-meaning">일이 AI나 다른 직무로 넘어갑니다.</p>
+              <div class="hz-diag__models" id="hz-diag-models"></div>
+              <p class="hz-diag__legend">왼쪽부터 Wowledge · Bain · Deloitte · McKinsey · PwC · Gartner</p>
+              <p class="hz-diag__count" id="hz-diag-count">6개 모델 중 4곳이 역할대체로 판정했습니다.</p>
+            </div>
+
+            <div class="hz-diag__c hz-diag__c--move">
+              <span class="hz-k">지금 바뀌어야 할 역할 전환</span>
+              <div class="hz-diag__ab">
+                <div><span>As-Is · 지금</span><p id="hz-diag-asis">공고·서류·면접을 직접 운영하는 담당자</p></div>
+                <span class="hz-diag__arw" aria-hidden="true">→</span>
+                <div><span>To-Be · 옮겨 갈 자리</span><p id="hz-diag-tobe">스킬 기반 채용과 AI 면접을 설계하는 사람</p></div>
+              </div>
+              <span class="hz-k hz-diag__klabel">요구 스킬</span>
+              <ul class="hz-diag__skills" id="hz-diag-skills">
+                <li>넘어갈 업무를 먼저 정리한다</li>
+                <li>스킬 기반 인재관리로 옮긴다</li>
+                <li>AI 교육설계·직무분석을 배운다</li>
+              </ul>
+            </div>
+
+            <div class="hz-diag__c hz-diag__c--track">
+              <span class="hz-k">추천 Z-HR 자격 트랙</span>
+              <p class="hz-diag__track"><b id="hz-diag-code">Z-HRM</b><span id="hz-diag-track">HRM 전문가</span></p>
+              <p class="hz-diag__course" id="hz-diag-course">Z-HRM · Z-HRD 재설계 과목</p>
+              <ul class="hz-diag__cur" id="hz-diag-cur">
+                <li>HR 전략·제도 설계 · 직무분석</li>
+                <li>스킬 기반 채용 · AI 교육설계</li>
+              </ul>
+              <div class="hz-diag__cta">
+                <a class="hz-btn hz-btn--primary" id="hz-diag-go" href="#hz-track-hrm">트랙 자세히 보기 <span class="hz-arw">→</span></a>
+                <a class="hz-btn hz-btn--ghost" href="#hz-apply">모집 요강 보기</a>
+              </div>
+            </div>
+          </div>
+
+          <p class="hz-tiny hz-diag__note">판정과 요구 스킬은 6개 모델 판정표(슬라이드 11쪽)를 3단계로 묶은 12쪽 기준이고, 추천 트랙은 같은 자료의 해당 과정·커리큘럼을 따랐습니다. 직무명·용어는 원자료 그대로입니다.</p>
+        </div>
+
+        <div class="hz-block">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">내 직무는 어디로 가는가</h3>
+            <p class="hz-small">6개 모델의 판정을 한 장에 모았습니다. 줄을 눌러 그 자리에서 먼저 할 일을 보세요.</p>
+          </div>
+
+          <div class="hz-matrix-bar">
+            <button class="hz-chip" type="button" aria-pressed="true" data-filter="all">전체</button>
+            <button class="hz-chip" type="button" aria-pressed="false" data-filter="grow"><span class="hz-sw hz-sw--grow"></span>역할증대</button>
+            <button class="hz-chip" type="button" aria-pressed="false" data-filter="up"><span class="hz-sw hz-sw--up"></span>역할변화</button>
+            <button class="hz-chip" type="button" aria-pressed="false" data-filter="rep"><span class="hz-sw hz-sw--rep"></span>역할대체</button>
+          </div>
+
+          <div class="hz-mx__scroll">
+            <table class="hz-mx" id="hz-mx">
+              <thead>
+                <tr>
+                  <th scope="col">직무</th><th scope="col">Wowledge</th><th scope="col">Bain</th><th scope="col">Deloitte</th>
+                  <th scope="col">McKinsey</th><th scope="col">PwC</th><th scope="col">Gartner</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-role="chro">
+                  <th scope="row">CHRO</th>
+                  <td><span class="hz-cell hz-grow">증대·확대</span></td><td><span class="hz-cell hz-grow">증대·확대</span></td><td><span class="hz-cell hz-grow">증대·확대</span></td>
+                  <td><span class="hz-cell hz-grow">증대·확대</span></td><td><span class="hz-cell hz-grow">증대·확대</span></td><td><span class="hz-cell hz-grow">증대·확대</span></td>
+                </tr>
+                <tr data-role="hrbp">
+                  <th scope="row">HRBP</th>
+                  <td><span class="hz-cell hz-up">역할변화</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-up">역할변화</span></td>
+                  <td><span class="hz-cell hz-up">역할변화</span></td><td><span class="hz-cell hz-up">역할변화</span></td><td><span class="hz-cell hz-up">변화·세분화</span></td>
+                </tr>
+                <tr data-role="recruit">
+                  <th scope="row">채용 담당</th>
+                  <td><span class="hz-cell hz-rep">대체·이관</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-rep">대체·통합</span></td>
+                  <td><span class="hz-cell hz-rep">대체·통합</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-rep">대체·통합</span></td>
+                </tr>
+                <tr data-role="reward">
+                  <th scope="row">총보상</th>
+                  <td><span class="hz-cell hz-rep">대체·이관</span></td><td><span class="hz-cell hz-grow">역할증대</span></td><td><span class="hz-cell hz-rep">대체·통합</span></td>
+                  <td><span class="hz-cell hz-rep">대체·분석</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td>
+                </tr>
+                <tr data-role="learning">
+                  <th scope="row">교육·조직개발</th>
+                  <td><span class="hz-cell hz-rep">대체·분산</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-rep">대체·통합</span></td>
+                  <td><span class="hz-cell hz-rep">대체·통합</span></td><td><span class="hz-cell hz-up">역할변화</span></td><td><span class="hz-cell hz-rep">대체·통합</span></td>
+                </tr>
+                <tr data-role="ops">
+                  <th scope="row">HR 운영·서비스</th>
+                  <td><span class="hz-cell hz-rep">대체·이관</span></td><td><span class="hz-cell hz-grow">증대·전환</span></td><td><span class="hz-cell hz-up">재설계·변환</span></td>
+                  <td><span class="hz-cell hz-up">재설계·기술</span></td><td><span class="hz-cell hz-up">재설계·변환</span></td><td><span class="hz-cell hz-up">재설계·제품화</span></td>
+                </tr>
+                <tr data-role="labor">
+                  <th scope="row">노사관계</th>
+                  <td><span class="hz-cell hz-grow">공유·지원</span></td><td><span class="hz-cell hz-grow">역할증대</span></td><td><span class="hz-cell hz-grow">증대·확대</span></td>
+                  <td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-grow">증대·집중</span></td>
+                </tr>
+                <tr data-role="generalist">
+                  <th scope="row">HR 제너럴리스트</th>
+                  <td><span class="hz-cell hz-up">역할변화</span></td><td><span class="hz-cell hz-grow">증대·AI보강</span></td><td><span class="hz-cell hz-rep">역할대체</span></td>
+                  <td><span class="hz-cell hz-rep">대체·전문화</span></td><td><span class="hz-cell hz-up">변화·통합</span></td><td><span class="hz-cell hz-up">변화·세분화</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="hz-mx-detail">
+            <div class="hz-mx-detail__c">
+              <span class="hz-k">판정 · 뜻</span>
+              <p class="hz-v" id="hz-mx-v">역할대체 Skill Replace — 일이 AI나 다른 직무로 넘어갑니다.</p>
+            </div>
+            <div class="hz-mx-detail__c">
+              <span class="hz-k">요구 스킬</span>
+              <ul id="hz-mx-s">
+                <li>넘어갈 업무를 먼저 정리한다</li>
+                <li>스킬 기반 인재관리로 옮긴다</li>
+                <li>AI 교육설계·직무분석을 배운다</li>
+              </ul>
+            </div>
+            <div class="hz-mx-detail__c">
+              <span class="hz-k">이어지는 과정</span>
+              <p class="hz-v" id="hz-mx-c">Z-HRM · Z-HRD (재설계 과목)</p>
+              <ul id="hz-mx-cur">
+                <li>HR 전략·제도 설계 · 직무분석</li>
+                <li>스킬 기반 채용 · AI 교육설계</li>
+              </ul>
+            </div>
+          </div>
+          <p class="hz-tiny" style="margin-top:12px">출처: Wowledge 정리 이미지(Evolution of HR Roles) 기반 6개 모델 비교. 노사관계 ‘공유·지원’은 역할증대로 묶어 집계했습니다.</p>
+        </div>
+
+        <div class="hz-block" id="hz-position">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">내 자리에서 먼저 할 일</h3>
+            <p class="hz-small">역할대체로 본 모델 수로 직무를 줄 세웠습니다. 오른쪽으로 갈수록 AI가 먼저 가져가는 업무가 많습니다.</p>
+          </div>
+
+          <div class="hz-jmap hz-rv" id="hz-ladder">
+            <div class="hz-jmap__scroll">
+              <div class="hz-jmap__in">
+                <div class="hz-jmap__row hz-jmap__row--above">
+                  <div class="hz-jmap__cell hz-jmap__cell--pair">
+                    <button class="hz-jmap__node" type="button" data-pos="CHRO|0곳|역할증대 — AI 분석을 경영 판단으로 바꾸는 힘이 핵심입니다. 코너스톤 + Z-HRBP 전략 과목이 직접 이어집니다.">
+                      <span class="hz-jmap__dot">0</span><b>CHRO</b>
+                    </button>
+                    <button class="hz-jmap__node hz-jmap__node--up" type="button" data-pos="HRBP|0곳|역할변화 — 6개 모델 중 5곳이 역할변화로 봅니다. 반복 업무를 AI에 넘기고 현업 조직 컨설팅으로 올라서는 자리로, Z-HRBP가 직접 해당됩니다.">
+                      <span class="hz-jmap__dot">0</span><b>HRBP</b>
+                    </button>
+                  </div>
+                  <div class="hz-jmap__cell"></div>
+                  <div class="hz-jmap__cell"></div>
+                  <div class="hz-jmap__cell"></div>
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node hz-jmap__node--rep" type="button" data-pos="채용 담당|4곳|역할대체 — 가장 먼저 준비해야 하는 자리입니다. 스킬 기반 채용과 AI 교육설계로 새 영역을 여는 Z-HRM·Z-HRD가 직접 해당됩니다.">
+                      <span class="hz-jmap__dot">4</span><b>채용 담당</b>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="hz-jmap__axisrow">
+                  <div><span class="hz-jmap__cnt">0곳</span></div>
+                  <div><span class="hz-jmap__cnt">1곳</span></div>
+                  <div><span class="hz-jmap__cnt">2곳</span></div>
+                  <div><span class="hz-jmap__cnt">3곳</span></div>
+                  <div><span class="hz-jmap__cnt">4곳</span></div>
+                </div>
+                <div class="hz-jmap__line"></div>
+
+                <div class="hz-jmap__row hz-jmap__row--below">
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node" type="button" data-pos="노사관계|0곳|역할증대 — 6개 모델 모두 역할증대로 봅니다. AI 윤리·거버넌스와 갈등 조정이 핵심 역량이 됩니다.">
+                      <span class="hz-jmap__dot">0</span><b>노사관계</b>
+                    </button>
+                  </div>
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node hz-jmap__node--up" type="button" data-pos="HR 운영·서비스|1곳|역할변화 — 반복 업무를 AI에 맡기고, 서비스 설계와 제품화로 올라섭니다. Z-HRBP(조직설계·변화관리)가 맞습니다.">
+                      <span class="hz-jmap__dot">1</span><b>HR 운영·서비스</b>
+                    </button>
+                  </div>
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node hz-jmap__node--up" type="button" data-pos="HR 제너럴리스트|2곳|판정이 갈립니다 — 데이터로 문제를 찾는 습관을 먼저 붙이면 방향을 정하는 쪽에 섭니다. Z-HRBP 또는 Z-HRM 재설계 과목.">
+                      <span class="hz-jmap__dot">2</span><b>HR 제너럴리스트</b>
+                    </button>
+                  </div>
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node hz-jmap__node--rep" type="button" data-pos="총보상|3곳|역할대체 쪽 — 제도 설계 역량을 스킬 기반으로 다시 세우면 보상 전문성은 오히려 희소해집니다. Z-HRM 평가·보상 설계.">
+                      <span class="hz-jmap__dot">3</span><b>총보상</b>
+                    </button>
+                  </div>
+                  <div class="hz-jmap__cell">
+                    <button class="hz-jmap__node hz-jmap__node--rep" type="button" data-pos="교육·조직개발|4곳|역할대체 — 스킬맵과 AI 교육설계로 새 영역을 여는 Z-HRD가 직접 해당됩니다.">
+                      <span class="hz-jmap__dot">4</span><b>교육·조직개발</b>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="hz-jmap__scale"><span>역할증대 · Skill Grow</span><span>역할대체 · Skill Replace</span></div>
+            <p class="hz-jmap__hint">← 좌우로 넘겨 8개 직무를 모두 보세요 →</p>
+          </div>
+          <p class="hz-small" id="hz-pos-out" style="margin-top:16px;min-height:26px">칸을 누르면 그 자리에서 먼저 할 일을 보여 드립니다.</p>
+        </div>
+
+        <p class="hz-side-note">내 자리를 아는 것이, 다음 한 걸음의 시작입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-section hz-section--dark hz-results" id="hz-cert">
+  <div class="hz-wrap">
+    <div class="hz-split">
+      <aside class="hz-split__side">
+        <div class="hz-split__sticky">
+          <span class="hz-part"><b>02</b>결과물 · The Proof</span>
+          <h2 class="hz-h2">10개월 뒤,<br>손에 쥐는 것.</h2>
+          <p class="hz-lead">수료증 한 장으로 끝나지 않습니다. 고객이 검증한 프로젝트 1건과 포트폴리오 10건, 두 기관 공동 명의 자격이 함께 남습니다.</p>
+          <div class="hz-results__note">
+            <span class="hz-k">1기 기준</span>
+            <ul>
+              <li>10차수 중 6~10차수는 실제 고객 과제 수행</li>
+              <li>10차수에 고객사 앞에서 최종 보고</li>
+              <li>자격 유효 3년 · 만료 전 갱신</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <div class="hz-split__main">
+        <figure class="hz-diploma hz-rv">
+          <div class="hz-diploma__paper">
+            <div class="hz-diploma__top">
+              <img src="https://jadechung-hub.github.io/balance-map/zhr/zhr_mark.png" alt="" aria-hidden="true">
+              <span>HR 전문가 자격과정 · Z-HR</span>
+              <em>1기</em>
+            </div>
+            <p class="hz-diploma__k">Certificate of Completion</p>
+            <h3 class="hz-diploma__t">HR 전문가 자격증</h3>
+            <p class="hz-diploma__for">Z-HRBP 컨설턴트 과정 수료 · 한국인사관리협회 · 리박스컨설팅 공동 인증</p>
+            <div class="hz-diploma__rows">
+              <div><span>자격명</span><b>Z-HRBP 컨설턴트</b></div>
+              <div><span>유효기간</span><b>3년</b></div>
+              <div><span>발급</span><b>두 기관 공동 명의</b></div>
+            </div>
+            <div class="hz-diploma__sign">
+              <div><span>한국인사관리협회</span><i></i></div>
+              <div><span>리박스컨설팅</span><i></i></div>
+              <em class="hz-seal">Z</em>
+            </div>
+          </div>
+          <figcaption>수료 기준 — 출석 30% · 과제·실습 30% · 프로젝트 평가 15% · 최종 평가 15% (1기 안내, 합산 기준)</figcaption>
+        </figure>
+
+        <div class="hz-block hz-block--dark">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">포트폴리오 10건</h3>
+            <p class="hz-small">코칭 한 번에 산출물 한 건. 마지막에는 고객이 검증한 프로젝트가 남습니다.</p>
+          </div>
+          <ol class="hz-pflist">
+            <li><span>01</span><b>목표·구성 설계</b><em>3월 · 2회차</em></li>
+            <li><span>02</span><b>조직 이슈 정리</b><em>4월 · 4회차</em></li>
+            <li><span>03</span><b>데이터 진단 초안</b><em>5월 · 6회차</em></li>
+            <li><span>04</span><b>컨설팅 틀 정리</b><em>6월 · 8회차</em></li>
+            <li><span>05</span><b>워크숍 설계안</b><em>7월 · 10회차</em></li>
+            <li><span>06</span><b>크로스 과제 진단</b><em>8월 · 12회차</em></li>
+            <li><span>07</span><b>크로스 과제 점검</b><em>8월 · 14회차</em></li>
+            <li><span>08</span><b>현업 적용 결과</b><em>8월 · 16회차</em></li>
+            <li><span>09</span><b>보완</b><em>9월 · 17회차</em></li>
+            <li><span>10</span><b>완성·발표 준비</b><em>9월 · 18회차</em></li>
+          </ol>
+          <p class="hz-tiny">크로스 과제는 참가 기업끼리 과제를 서로 바꿔 부여합니다. 한 사람이 서로 다른 두 조직의 문제를 다뤄 보는 장치입니다.</p>
+        </div>
+
+        <div class="hz-block hz-block--dark">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">경력에 맞춰 고르는 3대 자격</h3>
+            <p class="hz-small">코너스톤과 리스킬링은 함께 배우고, 전공 트랙 하나가 자격명을 정합니다.</p>
+          </div>
+          <div class="hz-cred3">
+            <article id="hz-track-hrm">
+              <span class="hz-cred3__code">Z-HRM</span>
+              <b>HRM 전문가</b>
+              <em>HRM 실무 2년 이상</em>
+              <ul>
+                <li>스킬 기반 직무분석·평가</li>
+                <li>AI 활용 채용·면접 설계</li>
+                <li>상시 성과관리와 피드백</li>
+                <li>평가·보상 시스템 설계</li>
+                <li>근로관계법 · AI 활용 규제</li>
+              </ul>
+            </article>
+            <article id="hz-track-hrd">
+              <span class="hz-cred3__code">Z-HRD</span>
+              <b>HRD 컨설턴트</b>
+              <em>HRD 실무 2년 이상</em>
+              <ul>
+                <li>스킬맵 기반 교육훈련·개발</li>
+                <li>AI 리터러시 교육 설계</li>
+                <li>개인화 학습경로·경력개발</li>
+                <li>리더·관리자 육성</li>
+                <li>퍼실리테이션 기법</li>
+              </ul>
+            </article>
+            <article id="hz-track-hrbp">
+              <span class="hz-cred3__code">Z-HRBP</span>
+              <b>HRBP 컨설턴트</b>
+              <em>HR 실무 3년 이상</em>
+              <ul>
+                <li>인간–AI 협업 조직 설계</li>
+                <li>워크포스 플래닝</li>
+                <li>HR AI 전략 수립</li>
+                <li>HR Analytics · 피플 데이터</li>
+                <li>변화관리·코칭, 재무 이해</li>
+              </ul>
+            </article>
+          </div>
+          <p class="hz-tiny">자격증 = 코너스톤 5과목 + 전공 트랙 1개 + 리스킬링 역량. 자격 유효 3년, Z-CHRO로 확장됩니다.</p>
+        </div>
+
+        <p class="hz-side-note">설명이 아니라, 남는 것으로 말합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-section" id="hz-method">
+  <div class="hz-wrap">
+    <div class="hz-split">
+      <aside class="hz-split__side">
+        <div class="hz-split__sticky">
+          <span class="hz-part"><b>03</b>가르치는 방식 · The Method</span>
+          <h2 class="hz-h2">강사의 이름이 아니라,<br>당신의 <em>역량 수준</em>에서 시작합니다.</h2>
+          <p class="hz-lead">미네르바 대학 방식의 모듈형 학습·코칭 체계입니다. 무엇을 이수하느냐에 따라 배우는 과목과 붙는 강사·코치가 사람마다 달라집니다.</p>
+          <div class="hz-results__note hz-results__note--light">
+            <span class="hz-k">첫 세션에서 정하는 것</span>
+            <ul>
+              <li>현재 역량 진단</li>
+              <li>전공 트랙 선택 (M · D · BP)</li>
+              <li>개인 커리큘럼과 코치 배정</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <div class="hz-split__main">
+        <div class="hz-block">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">코너스톤 · 전공 · 미래역량</h3>
+            <p class="hz-small">세 층을 쌓되, 어디서 시작하고 어디에 시간을 더 쓸지는 개인 역량에 맞춰 정합니다.</p>
+          </div>
+          <div class="hz-modmap">
+            <div class="hz-modmap__row">
+              <div class="hz-modmap__k"><b>코너스톤</b>공통 기반 5과목</div>
+              <div class="hz-modmap__v">
+                HR 전 영역을 하나의 구조로 잡는 공통 과목. <b>모든 과정이 함께 듣습니다.</b>
+                <div class="hz-modmap__tags"><span>HR·AI 트렌드</span><span>AI 리터러시</span><span>조직문화</span><span>HR Analytics</span><span>컨설팅 방법론</span></div>
+              </div>
+            </div>
+            <div class="hz-modmap__row">
+              <div class="hz-modmap__k"><b>전공 트랙</b>HRM · HRD · HRBP</div>
+              <div class="hz-modmap__v">
+                경력 분야에 따라 하나를 고릅니다. <b>고른 트랙이 자격명을 정합니다.</b>
+                <div class="hz-modmap__tags"><span>Z-HRM 전문가</span><span>Z-HRD 컨설턴트</span><span>Z-HRBP 컨설턴트</span></div>
+              </div>
+            </div>
+            <div class="hz-modmap__row">
+              <div class="hz-modmap__k"><b>미래역량</b>리더십 · 리스킬링</div>
+              <div class="hz-modmap__v">
+                AI 에이전트와 함께 일하는 힘을 붙입니다. <b>개인 진단 결과에 따라 난이도와 과제가 달라집니다.</b>
+                <div class="hz-modmap__tags"><span>AI 에이전트</span><span>데이터 관리</span><span>문제해결</span><span>퍼실리테이션</span><span>코칭 리더십</span></div>
+              </div>
+            </div>
+            <div class="hz-modmap__row hz-modmap__row--rule">
+              <div class="hz-modmap__k"><b>맞춤 배정</b>적용 방식</div>
+              <div class="hz-modmap__v">
+                같은 기수·같은 과목도 <b>역량 수준에 따라 강사와 난이도, 코칭 과제가 달라집니다.</b> 진단 → 모듈 선택 → 강사·코치 매칭 → 포트폴리오 코칭 순으로 운영합니다.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hz-crew">
+          <div class="hz-crew__c">
+            <span class="hz-k">현장 컨설턴트진</span>
+            <b><em>15년 이상</em> 현장에서 수많은 프로젝트를 수행해 온 리박스 컨설턴트진</b>
+            <p>제도 설계·조직 진단·평가와 보상·리더십 개발을 실제 고객사에서 수행한 사람들이 모듈을 직접 이끕니다. 강의 후에는 과제 단위로 붙어 디브리핑합니다.</p>
+          </div>
+          <div class="hz-crew__c">
+            <span class="hz-k">프로그램 리드</span>
+            <b><em>30년 이상</em> HRD·HRM·HRBP를 거쳐 185개국 CHRO를 지낸 정태희 대표</b>
+            <p>전 Continental Korea HR 부사장, 전 GE Korea HR 전무, 전 Sun Microsystems 185개국 HR 총괄. 글로벌 인사 경험을 국내 현장의 언어로 옮겨 직접 수업과 멘토링을 맡습니다.</p>
+          </div>
+        </div>
+
+        <div class="hz-proc">
+          <div class="hz-proc__c"><span class="hz-n">01</span><b>포트폴리오 제작</b><p>내 조직의 실제 과제로 산출물을 만듭니다. 이론 정리가 아니라 제출 가능한 문서로 남깁니다.</p></div>
+          <div class="hz-proc__c"><span class="hz-n">02</span><b>1:1 멘토링</b><p>개인 커리큘럼과 과제를 두고 컨설턴트와 일대일로 방향을 잡습니다.</p></div>
+          <div class="hz-proc__c"><span class="hz-n">03</span><b>디브리핑</b><p>수업과 과제를 되짚어, 무엇이 통했고 무엇이 약했는지 언어로 정리합니다.</p></div>
+          <div class="hz-proc__c"><span class="hz-n">04</span><b>실전 코칭</b><p>고객 앞 보고를 전제로 발표·자료·논리를 다듬습니다.</p></div>
+        </div>
+
+        <div class="hz-block">
+          <div class="hz-block__head">
+            <h3 class="hz-h3">20회, 10개월의 흐름</h3>
+            <p class="hz-small">10차수 40시간 수업에 포트폴리오 코칭 10회가 붙습니다. 한 차수는 이론 1시간 · 실습 1시간 · 나눔 1시간 · 과제 1시간으로 씁니다.</p>
+          </div>
+          <ol class="hz-phase hz-rv">
+            <li>
+              <span class="hz-phase__m">03 — 07</span>
+              <b>기반을 세우다</b>
+              <p>코너스톤 5과목 · 단체전 5회 · 포트폴리오 코칭 ①~⑤</p>
+              <em>1 — 10회차</em>
+            </li>
+            <li>
+              <span class="hz-phase__m">08</span>
+              <b>내 전공으로 들어가다</b>
+              <p>전문 모듈 3회(내 트랙) · 크로스 과제 ⑥~⑧</p>
+              <em>11 — 16회차</em>
+            </li>
+            <li>
+              <span class="hz-phase__m">09 — 10</span>
+              <b>증명하고 마무리하다</b>
+              <p>포트폴리오 ⑨⑩ 완성 · 프로젝트 발표·필기시험 · 졸업·자격 수여</p>
+              <em>17 — 20회차</em>
+            </li>
+          </ol>
+          <p class="hz-tiny">월별 배치와 차수별 주제는 확정 전 가안입니다. 크로스 과제는 참가 기업끼리 과제를 바꿔 수행합니다.</p>
+        </div>
+
+        <p class="hz-side-note">같은 과목도, 깊이는 사람마다 다릅니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-section hz-section--tight hz-section--grey" id="hz-trust">
+  <div class="hz-wrap">
+    <div class="hz-trust">
+      <div class="hz-trust__head">
+        <span class="hz-part"><b>04</b>운영사 · The Operator</span>
+        <h2 class="hz-h2">현장에서 만든 방법론을<br>그대로 옮겼습니다.</h2>
+        <p class="hz-lead">전 세계 6개국에서 리더와 조직을 설계해 온 리박스컨설팅이 과정을 기획하고 운영합니다. 강의용으로 만든 커리큘럼이 아니라, 고객사에서 쓰는 방법론입니다.</p>
+      </div>
+
+      <div class="hz-trust__stats">
+        <div><b>2018</b><span>설립</span></div>
+        <div><b>6개국</b><span>운영</span></div>
+        <div><b>200<em>+</em></b><span>고객 기업</span></div>
+        <div><b>45<em>+</em></b><span>인사 솔루션 모델</span></div>
+      </div>
+    </div>
+
+    <div class="hz-trust__forbes">
+      <img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2025.png" alt="포브스 2025 고객신뢰도 1위">
+      <img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2026.png" alt="포브스 2026 고객신뢰도 1위">
+      <p><b>포브스 선정 2025 · 2026 2년 연속 고객신뢰도 1위 프리미엄 브랜드 대상</b> — HR 컨설팅 부문</p>
+    </div>
+
+    <div class="hz-mq" role="region" aria-label="함께한 고객사 로고">
+      <div class="hz-mq__t">
+        <div class="hz-mq__g"><span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" alt="코카콜라" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" alt="삼성" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" alt="나이키" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" alt="현대자동차" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" alt="유니레버" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" alt="SK" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" alt="LG에너지솔루션" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" alt="AXA" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" alt="기아" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" alt="BD" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" alt="POSCO" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" alt="LG" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" alt="아모레퍼시픽" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" alt="SC제일은행" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" alt="롯데지주" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" alt="신세계" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" alt="올림푸스" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" alt="S-OIL" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" alt="네이버" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" alt="네이버클라우드" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" alt="한화투자증권" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" alt="신한은행" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" alt="현대모비스" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" alt="GS리테일" loading="lazy" decoding="async"></span></div>
+        <div class="hz-mq__g" aria-hidden="true"><span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" alt="코카콜라" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" alt="삼성" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" alt="나이키" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" alt="현대자동차" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" alt="유니레버" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" alt="SK" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" alt="LG에너지솔루션" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" alt="AXA" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" alt="기아" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" alt="BD" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" alt="POSCO" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" alt="LG" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" alt="아모레퍼시픽" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" alt="SC제일은행" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" alt="롯데지주" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" alt="신세계" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" alt="올림푸스" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" alt="S-OIL" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" alt="네이버" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" alt="네이버클라우드" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" alt="한화투자증권" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" alt="신한은행" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" alt="현대모비스" loading="lazy" decoding="async"></span>
+            <span class="hz-mq__i" style="--h:42px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" alt="GS리테일" loading="lazy" decoding="async"></span></div>
+      </div>
+    </div>
+
+    <div class="hz-trust__lines">
+      <span><b>Z Consulting</b> A to Z 인사 컨설팅</span>
+      <span><b>Agentic HR</b> AI 기반 HR 조직 재설계</span>
+      <span><b>OKR</b> 전략–평가–보상 21단계</span>
+      <span><b>re:Skilling Academy</b> Z Academy · CELEMI</span>
+    </div>
+    <p class="hz-tiny">출처: 리박스컨설팅 홈페이지(rebox.asia), 2026.12 확인 · 고객사 로고는 사용 동의 후 게재</p>
+  </div>
+</section>
+
+<section class="hz-section" id="hz-apply">
+  <div class="hz-wrap">
+    <div class="hz-sec-head">
+      <div class="hz-t">
+        <span class="hz-part"><b>05</b>모집·신청 · Admission</span>
+        <h2 class="hz-h2">정원 15명.<br>한 사람의 커리큘럼까지 <em>손으로</em> 봅니다.</h2>
+      </div>
+      <p class="hz-lead">현업 2년 이상 HR 실무자를 위한 컨설턴트 자격 과정입니다. 서류와 포트폴리오로 지원하고, 2월 둘째 주 합격 안내 후 2월 28일까지 수강료를 납부합니다.</p>
+    </div>
+
+    <div class="hz-spec">
+      <div class="hz-spec__rows">
+        <div class="hz-spec__row"><span class="hz-k">개강</span><span class="hz-v"><em>2027. 3. 5</em><small>이후 차수 일정은 확정 후 안내</small></span></div>
+        <div class="hz-spec__row"><span class="hz-k">기간·시간</span><span class="hz-v">10차수 · 차수당 4시간 (총 40시간)<small>이론 1H · 실습 1H · 나눔 1H · 포트폴리오 과제 1H + 코칭 10회</small></span></div>
+        <div class="hz-spec__row"><span class="hz-k">정원</span><span class="hz-v">기수당 <em>15명 내외</em></span></div>
+        <div class="hz-spec__row"><span class="hz-k">대상</span><span class="hz-v">HRM·HRD 실무 2년 이상 · HR 실무 3년 이상</span></div>
+        <div class="hz-spec__row"><span class="hz-k">수강료</span><span class="hz-v">350만원 <small>월 35만원 × 10회 · 세금계산서 발행</small></span></div>
+        <div class="hz-spec__row"><span class="hz-k">주관</span><span class="hz-v">한국인사관리협회 × 리박스컨설팅<small>공동 기획 · 공동 운영 · 공동 인증</small></span></div>
+        <div class="hz-spec__row"><span class="hz-k">교육 장소</span><span class="hz-v">re:Space (서울 성수동)</span></div>
+        <div class="hz-spec__row"><span class="hz-k">신청 마감</span><span class="hz-v"><em>2027. 2. 20</em></span></div>
+        <div class="hz-spec__row"><span class="hz-k">사전 설명회</span><span class="hz-v">12월 · 1월 · 2월 (3회)<small>참석은 선택, 신청 전 과정 상담</small></span></div>
+        <div class="hz-spec__row"><span class="hz-k">문의</span><span class="hz-v">rebox@rebox.asia · 02-501-7379</span></div>
+      </div>
+
+      <aside class="hz-price">
+        <span class="hz-k">TUITION · 1기</span>
+        <div class="hz-p"><b>350</b><span>만원</span></div>
+        <p class="hz-s">월 35만원 × 10회. 10차수 40시간 수업과 포트폴리오 코칭 10회, 고객 과제 수행이 포함됩니다.</p>
+        <hr>
+        <div class="hz-lines">
+          <div><span>결제·세금계산서</span><b>세금계산서 발행</b></div>
+          <div><span>회사 교육비</span><b>지원 서류 발급</b></div>
+          <div><span>취소·환불</span><b>개강 2주 전까지 100%</b></div>
+        </div>
+        <div class="hz-price__cta">
+          <a class="hz-btn hz-btn--primary" href="#hz-faq">지원 절차 확인 <span class="hz-arw">→</span></a>
+          <a class="hz-btn hz-btn--ghost" href="mailto:rebox@rebox.asia?subject=%5BZ-HR%5D%201%EA%B8%B0%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD">상담 신청 · rebox@rebox.asia</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hz-block" style="margin-top:72px">
+      <div class="hz-block__head">
+        <h3 class="hz-h3">350만원의 값</h3>
+        <p class="hz-small">수료 기준과 남는 혜택을 한자리에서 확인하세요.</p>
+      </div>
+      <div class="hz-pair" style="border-top-color:var(--ink)">
+        <div class="hz-pair__c">
+          <span class="hz-k">수료 기준</span>
+          <ul class="hz-cert__rows" style="margin-top:14px">
+            <li class="hz-cert__row" style="display:flex;justify-content:space-between;gap:12px;padding:10px 0"><span class="hz-n">출석</span><span class="hz-w">30%</span></li>
+            <li class="hz-cert__row" style="display:flex;justify-content:space-between;gap:12px;padding:10px 0"><span class="hz-n">과제·실습</span><span class="hz-w">30%</span></li>
+            <li class="hz-cert__row" style="display:flex;justify-content:space-between;gap:12px;padding:10px 0"><span class="hz-n">프로젝트 평가 (10차수)</span><span class="hz-w">15%</span></li>
+            <li class="hz-cert__row" style="display:flex;justify-content:space-between;gap:12px;padding:10px 0"><span class="hz-n">최종 평가 (시험·인터뷰)</span><span class="hz-w">15%</span></li>
+          </ul>
+          <p class="hz-tiny" style="margin-top:12px">발급: 한국인사관리협회 + 리박스컨설팅 · 유효 3년 · 미이수 시 재수강 가능. 평가 비중은 1기 안내 기준입니다.</p>
+        </div>
+        <div class="hz-pair__c">
+          <span class="hz-k">수료 후 남는 것</span>
+          <ul>
+            <li>두 기관 공동 명의 자격증 · 3년 유효</li>
+            <li>기수제 동문 — Z커뮤니티 프리미엄</li>
+            <li>한국인사관리협회 회원 자격 · 협회지</li>
+            <li>리스킬링 아카데미 30% 할인</li>
+            <li>리박스·협회 HR 세미나 우선 초대</li>
+            <li>고객 컨설팅 산출물 1건 (10차수 발표)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="hz-block" style="margin-top:64px">
+      <div class="hz-block__head">
+        <h3 class="hz-h3">신청부터 개강까지</h3>
+        <p class="hz-small">서류와 포트폴리오로 지원하고, 합격 안내 후 수강료를 납부합니다.</p>
+      </div>
+      <div class="hz-flow">
+        <div class="hz-flow__c"><span class="hz-n">STEP 1</span><b>신청서·진단지 제출</b><span>신청서 + 포트폴리오(자유 형식) + 커리어 진단지</span></div>
+        <div class="hz-flow__c"><span class="hz-n">STEP 2</span><b>서류 검토·배정</b><span>전문성, 의지와 성실함 · 과정별 경력 요건 확인</span></div>
+        <div class="hz-flow__c"><span class="hz-n">STEP 3</span><b>합격 안내</b><span>지원 동기와 1년·3년 계획을 함께 봅니다</span><em>2월 둘째 주</em></div>
+        <div class="hz-flow__c"><span class="hz-n">STEP 4</span><b>수강료 납부</b><span>세금계산서 · 회사 교육비 처리 가능</span><em>2027.2.28까지</em></div>
+        <div class="hz-flow__c"><span class="hz-n">STEP 5</span><b>개강</b><span>1차수에서 개인 커리큘럼 설계</span><em>2027.3.5</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-section hz-section--tight hz-section--grey" id="hz-faq">
+  <div class="hz-wrap">
+    <div class="hz-faq">
+      <div class="hz-faq__head">
+        <span class="hz-part"><b>06</b>FAQ</span>
+        <h2 class="hz-h2">묻기 전에<br>필요한 답.</h2>
+        <p class="hz-small">남은 질문은 rebox@rebox.asia · 02-501-7379로 문의하시면 됩니다.</p>
+      </div>
+      <div class="hz-acc" id="hz-acc-faq">
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="true"><span class="hz-q">Q1</span>어떤 과정을 골라야 하나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">경력 분야로 고릅니다. HRM 2년 이상이면 <b>Z-HRM</b>, HRD 2년 이상이면 <b>Z-HRD</b>, HR 3년 이상이면 <b>Z-HRBP</b>입니다. 첫 세션에서 현장 과제를 보고 트랙을 다시 확인합니다.</div></div>
+        </div>
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="false"><span class="hz-q">Q2</span>세 과정이 따로 수업하나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">코너스톤 과목과 리스킬링 필수 과목은 함께, 전문 역량은 과정별로 듣습니다. 함께 배우며 다른 직무의 HR 동료와 네트워크가 생깁니다.</div></div>
+        </div>
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="false"><span class="hz-q">Q3</span>수업 시간은 얼마나 되나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">10차수, 차수당 4시간입니다(이론 1H · 실습 1H · 나눔 1H · 포트폴리오 과제 1H). 여기에 포트폴리오 코칭 10회가 더해져 총 20회로 운영됩니다.</div></div>
+        </div>
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="false"><span class="hz-q">Q4</span>내 업무와 연결되나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">첫 차수에 내 현장 과제로 개인 커리큘럼을 설계하고, 마지막 차수에 그 결과를 발표합니다. 배운 내용이 곧 내 조직에 적용할 산출물이 됩니다.</div></div>
+        </div>
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="false"><span class="hz-q">Q5</span>회사 교육비로 처리할 수 있나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">가능합니다. 회사 양식에 맞춰 교육비 지원 서류를 발급하고 세금계산서를 발행합니다.</div></div>
+        </div>
+        <div class="hz-acc__i">
+          <button class="hz-acc__b" type="button" aria-expanded="false"><span class="hz-q">Q6</span>결석하면 보강이 있나요?<span class="hz-ic">+</span></button>
+          <div class="hz-acc__c"><div class="hz-in">결석 차수는 2기에서 보강합니다. 보강을 마칠 때까지 자격증 발급은 보류됩니다. 온라인 참여는 지원하지 않으며, 강의 자료는 배부합니다.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hz-cta" id="hz-cta">
+  <div class="hz-wrap">
+    <div class="hz-msg3">
+      <figure class="hz-msg3__still">
+        <img src="https://jadechung-hub.github.io/balance-map/zhr/message_jade_16x9.jpg" alt="리박스컨설팅 정태희 대표 인터뷰">
+        <figcaption>리박스컨설팅 정태희 대표 · 인터뷰 스틸</figcaption>
+      </figure>
+      <div class="hz-msg3__body">
+        <span class="hz-eyebrow">Message</span>
+        <blockquote>“이제, 인적자원(HR: Human Resources)이 아닌 <em>인간 존중(Human Respect)</em>입니다.”</blockquote>
+        <p>한 사람 한 사람을 중히 여김으로써 그들의 타고난 능력을 발휘할 수 있도록 이끌어 주는 인간 존중의 리더를 육성할 시기입니다. Z-HR이 키우려는 HR 컨설턴트의 모습입니다.</p>
+        <div class="hz-msg3__by">
+          <b>정태희</b><span class="hz-ln"></span>
+          <span>리박스컨설팅 대표 · 전 Continental Korea HR 부사장 · 전 GE Korea HR 전무<br>전 Sun Microsystems 185개국 HR 총괄 · DBR 객원편집위원</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hz-close">
+      <div>
+        <span class="hz-eyebrow">2027. 3. 5 개강 · 1기 15명</span>
+        <h2 class="hz-h2">커리어에 찍을 다음 점,<br>지금 정하세요.</h2>
+        <div class="hz-cta__b">
+          <a class="hz-btn hz-btn--gold hz-btn--lg" href="#hz-apply">1기 모집 요강 <span class="hz-arw">→</span></a>
+          <a class="hz-btn hz-btn--onDark hz-btn--lg" href="mailto:rebox@rebox.asia?subject=%5BZ-HR%5D%20%EC%84%A4%EB%AA%85%ED%9A%8C%20%EC%B0%B8%EC%84%9D%20%EC%8B%A0%EC%B2%AD">사전 설명회 신청</a>
+        </div>
+        <p class="hz-tiny" style="margin-top:18px;color:rgba(255,255,255,.5)">Email rebox@rebox.asia · Tel 02-501-7379 · rebox.asia</p>
+      </div>
+      <div class="hz-close__film">
+        <div class="hz-cta__film" id="hz-cta-film">
+          <video id="hz-cta-video" muted playsinline preload="none" poster="https://jadechung-hub.github.io/balance-map/zhr/rebox_ending_poster.jpg" aria-label="리박스컨설팅 브랜드 엔딩 필름 11초">
+            <source src="https://jadechung-hub.github.io/balance-map/zhr/rebox_logo_ending_11s.mp4" type="video/mp4">
+          </video>
+          <button class="hz-cta__play" id="hz-cta-play" type="button">브랜드 필름 보기 · 11초</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="hz-foot">
+  <div class="hz-wrap">
+    <div class="hz-foot__top">
+      <div class="hz-foot__host">
+        <div class="hz-foot__brand">
+          <img class="hz-mark" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_mark_cream.png" alt="Z-HR">
+          <div><b>Z-HR · HR 전문가 자격과정</b><span>한국인사관리협회 × re:BOX Consulting</span></div>
+        </div>
+        <p>본 과정은 한국인사관리협회와 리박스컨설팅이 공동으로 기획·운영하며, 수료 자격은 두 기관 공동 명의로 발급됩니다.</p>
+        <p>서울 성동구 성수동2가 280 성수SK V1 센터 1동 617 · re:Space</p>
+      </div>
+      <div class="hz-foot__links">
+        <div>
+          <span class="hz-k">과정</span>
+          <a href="#hz-change">변화와 배경</a>
+          <a href="#hz-cert">결과물</a>
+          <a href="#hz-method">가르치는 방식</a>
+          <a href="#hz-apply">모집·신청</a>
+        </div>
+        <div>
+          <span class="hz-k">문의</span>
+          <a href="mailto:rebox@rebox.asia">rebox@rebox.asia</a>
+          <a href="tel:+8225017379">02-501-7379</a>
+          <a href="https://rebox.asia" target="_blank" rel="noopener">rebox.asia</a>
+          <a href="#hz-faq">자주 묻는 질문</a>
+        </div>
+      </div>
+    </div>
+    <div class="hz-foot__bot">
+      <span>© 2026 re:BOX Consulting · 한국인사관리협회. All rights reserved.</span>
+      <span class="hz-draft">초안 v2 · 2026.12.18 · 대표님 승인 후 반영</span>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="https://jadechung-hub.github.io/balance-map/zhr/site.js"></script>

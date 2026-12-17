@@ -1,0 +1,122 @@
+[
+ {
+  "ko": "코카콜라",
+  "h": 43,
+  "file": "assets/img/clients/client_01.png"
+ },
+ {
+  "ko": "삼성",
+  "h": 62,
+  "file": "assets/img/clients/client_02.png"
+ },
+ {
+  "ko": "나이키",
+  "h": 55,
+  "file": "assets/img/clients/client_03.png"
+ },
+ {
+  "ko": "현대자동차",
+  "h": 95,
+  "file": "assets/img/clients/client_04.png"
+ },
+ {
+  "ko": "유니레버",
+  "h": 59,
+  "file": "assets/img/clients/client_05.png"
+ },
+ {
+  "ko": "SK",
+  "h": 46,
+  "file": "assets/img/clients/client_06.png"
+ },
+ {
+  "ko": "LG에너지솔루션",
+  "h": 82,
+  "file": "assets/img/clients/client_07.jpg"
+ },
+ {
+  "ko": "AXA",
+  "h": 43,
+  "file": "assets/img/clients/client_08.png"
+ },
+ {
+  "ko": "기아",
+  "h": 60,
+  "file": "assets/img/clients/client_09.jpg"
+ },
+ {
+  "ko": "BD",
+  "h": 74,
+  "file": "assets/img/clients/client_10.jpg"
+ },
+ {
+  "ko": "POSCO",
+  "h": 62,
+  "file": "assets/img/clients/client_11.png"
+ },
+ {
+  "ko": "LG",
+  "h": 55,
+  "file": "assets/img/clients/client_12.png"
+ },
+ {
+  "ko": "아모레퍼시픽",
+  "h": 95,
+  "file": "assets/img/clients/client_13.png"
+ },
+ {
+  "ko": "SC제일은행",
+  "h": 46,
+  "file": "assets/img/clients/client_14.jpg"
+ },
+ {
+  "ko": "롯데지주",
+  "h": 56,
+  "file": "assets/img/clients/client_15.jpg"
+ },
+ {
+  "ko": "신세계",
+  "h": 63,
+  "file": "assets/img/clients/client_16.png"
+ },
+ {
+  "ko": "올림푸스",
+  "h": 95,
+  "file": "assets/img/clients/client_17.png"
+ },
+ {
+  "ko": "S-OIL",
+  "h": 63,
+  "file": "assets/img/clients/client_18.png"
+ },
+ {
+  "ko": "네이버",
+  "h": 101,
+  "file": "assets/img/clients/client_19.png"
+ },
+ {
+  "ko": "네이버클라우드",
+  "h": 43,
+  "file": "assets/img/clients/client_20.png"
+ },
+ {
+  "ko": "한화투자증권",
+  "h": 61,
+  "file": "assets/img/clients/client_21.jpg"
+ },
+ {
+  "ko": "신한은행",
+  "h": 63,
+  "file": "assets/img/clients/client_22.png"
+ },
+ {
+  "ko": "현대모비스",
+  "h": 53,
+  "file": "assets/img/clients/client_23.png"
+ },
+ {
+  "ko": "GS리테일",
+  "h": 56,
+  "file": "assets/img/clients/client_24.png"
+ }
+]
