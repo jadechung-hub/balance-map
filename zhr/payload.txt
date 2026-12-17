@@ -1,37 +1,6 @@
-<!-- Z-HR 인사 전문가 자격과정 1기 · 아임웹 코드 위젯 (본문) · 2026-12-18 -->
+<!-- Z-HR 인사 전문가 자격과정 1기 · 아임웹 코드 위젯 본문 (사이트 상단/하단 사용) · 2026-12-18 -->
 <link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.css">
 <div class="hz-root">
-<header class="hz-nav" id="hz-nav">
-  <div class="hz-nav__in">
-    <a class="hz-nav__logo" href="#hz-top" aria-label="Z-HR HR전문가 자격과정">
-      <img class="hz-mark" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_mark.png" alt="Z-HR">
-      <span class="hz-lock"><b>Z-HR</b><span>HR 전문가 자격과정 · 1기</span></span>
-      <span class="hz-div" aria-hidden="true"></span>
-      <span class="hz-co">한국인사관리협회 × re:BOX Consulting</span>
-    </a>
-    <nav class="hz-nav__menu" aria-label="주요 섹션">
-      <a href="#hz-change"><i>01</i>변화와 배경</a>
-      <a href="#hz-cert"><i>02</i>결과물</a>
-      <a href="#hz-method"><i>03</i>가르치는 방식</a>
-      <a href="#hz-trust"><i>04</i>운영사</a>
-      <a href="#hz-apply"><i>05</i>모집·신청</a>
-    </nav>
-    <div class="hz-nav__cta">
-      <a class="hz-btn hz-btn--primary" href="#hz-apply">1기 모집 요강 <span class="hz-arw">→</span></a>
-    </div>
-    <button class="hz-nav__burger" id="hz-burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="hz-nav-m">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <div class="hz-nav__m" id="hz-nav-m">
-    <a href="#hz-change"><i>01</i>변화와 배경</a>
-    <a href="#hz-cert"><i>02</i>결과물</a>
-    <a href="#hz-method"><i>03</i>가르치는 방식</a>
-    <a href="#hz-trust"><i>04</i>운영사</a>
-    <a href="#hz-apply"><i>05</i>모집·신청</a>
-  </div>
-</header>
-
 <section class="hz-hero" id="hz-top">
   <div class="hz-hero__in">
     <div class="hz-ribbon">
@@ -817,40 +786,5 @@
     </div>
   </div>
 </section>
-
-<footer class="hz-foot">
-  <div class="hz-wrap">
-    <div class="hz-foot__top">
-      <div class="hz-foot__host">
-        <div class="hz-foot__brand">
-          <img class="hz-mark" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_mark_cream.png" alt="Z-HR">
-          <div><b>Z-HR · HR 전문가 자격과정</b><span>한국인사관리협회 × re:BOX Consulting</span></div>
-        </div>
-        <p>본 과정은 한국인사관리협회와 리박스컨설팅이 공동으로 기획·운영하며, 수료 자격은 두 기관 공동 명의로 발급됩니다.</p>
-        <p>서울 성동구 성수동2가 280 성수SK V1 센터 1동 617 · re:Space</p>
-      </div>
-      <div class="hz-foot__links">
-        <div>
-          <span class="hz-k">과정</span>
-          <a href="#hz-change">변화와 배경</a>
-          <a href="#hz-cert">결과물</a>
-          <a href="#hz-method">가르치는 방식</a>
-          <a href="#hz-apply">모집·신청</a>
-        </div>
-        <div>
-          <span class="hz-k">문의</span>
-          <a href="mailto:rebox@rebox.asia">rebox@rebox.asia</a>
-          <a href="tel:+8225017379">02-501-7379</a>
-          <a href="https://rebox.asia" target="_blank" rel="noopener">rebox.asia</a>
-          <a href="#hz-faq">자주 묻는 질문</a>
-        </div>
-      </div>
-    </div>
-    <div class="hz-foot__bot">
-      <span>© 2026 re:BOX Consulting · 한국인사관리협회. All rights reserved.</span>
-      <span class="hz-draft">초안 v2 · 2026.12.18 · 대표님 승인 후 반영</span>
-    </div>
-  </div>
-</footer>
 </div>
 <script src="https://jadechung-hub.github.io/balance-map/zhr/site.js"></script>
