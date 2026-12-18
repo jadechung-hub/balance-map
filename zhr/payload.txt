@@ -1,5 +1,5 @@
 <!-- Z-HR 인사 전문가 자격과정 1기 · v4 화이트 아키텍처 · 아임웹 코드 위젯 본문 (사이트 상단/하단 사용) · 2026-12-18 -->
-<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=11">
+<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=12">
 <div class="hz-root">
 <section class="z4-hero" id="hz-top">
   <div class="z4-wrap">
@@ -100,6 +100,7 @@
 
     <!-- 3초 HR 직무 진단 -->
     <div class="z4-panel hz-diag" id="hz-diag">
+      <div class="hz-diag__flag"><b>3초 테스트</b><span>내 직무 AI 영향도 바로 확인</span></div>
       <div class="z4-panel__head">
         <div>
           <h3 class="z4-h3">3초 HR 직무 진단</h3>
@@ -1378,4 +1379,4 @@
   </div>
 </section>
 </div>
-<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=11"></script>
+<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=12"></script>

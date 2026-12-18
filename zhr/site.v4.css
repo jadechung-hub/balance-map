@@ -22,7 +22,8 @@ body.hz-body{margin:0;padding:0;background:#fff}
   --up:#8A6314; --up-soft:#F6EFDF;
   --rep:#9A4333; --rep-soft:#F8ECE8;
   --max:1240px; --pad:28px;
-  font-family:'HZPre','HZNoto','Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,sans-serif;
+  --sans:'HZPre','HZNoto','Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,sans-serif;
+  font-family:var(--sans);
   color:var(--ink); background:#fff; font-size:16.5px; line-height:1.64; letter-spacing:-0.012em;
   word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
   overflow-x:clip;
@@ -126,9 +127,9 @@ body.hz-body{margin:0;padding:0;background:#fff}
 .z4-figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:44px}
 .z4-fig{padding:22px 22px 24px;border-left:1px solid var(--line)}
 .z4-fig:first-child{border-left:0;padding-left:0}
-.z4-fig__n{display:block;font-family:'HZSerif',serif;font-size:clamp(30px,3vw,42px);line-height:1.05;letter-spacing:-0.02em;color:var(--green)}
-.z4-fig__n em{font-style:normal;font-size:.6em;color:var(--gold);letter-spacing:0}
-.z4-fig__t{display:block;margin-top:10px;font-size:15.5px;font-weight:600;line-height:1.5;color:var(--ink2)}
+.z4-fig__n{display:block;font-family:var(--sans);font-weight:800;font-size:clamp(40px,5vw,56px);line-height:1;letter-spacing:-.03em;color:var(--green);white-space:nowrap}
+.z4-fig__n em{font-style:normal;font-weight:800;font-size:.5em;color:var(--gold);letter-spacing:-.01em}
+.z4-fig__t{display:block;margin-top:12px;font-size:16.5px;font-weight:600;line-height:1.5;color:var(--ink2)}
 .z4-fig__s{display:block;margin-top:6px;font-size:15px;color:var(--faint);line-height:1.45}
 
 /* ---------- panel ---------- */
@@ -1012,4 +1013,19 @@ body.hz-body{margin:0;padding:0;background:#fff}
 @media (max-width:760px){
   .z4-eval__bar{height:22px}
   .z4-eval__seg{font-size:0;justify-content:center;padding:0}
+}
+
+
+/* v12 — 통계 숫자 고딕 강조 + 3초 HR 직무 진단 하이라이트 */
+.hz-diag{border:2px solid var(--green);overflow:hidden;box-shadow:0 2px 4px rgba(15,26,20,.08),0 26px 48px -26px rgba(15,26,20,.5)}
+.hz-diag__flag{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-32px -32px 26px;padding:16px 30px;background:var(--green);color:#fff;font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.hz-diag__flag b{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:3px;background:var(--gold-2);color:var(--green-ink);font-size:15px;font-weight:800;letter-spacing:.04em}
+.hz-diag .z4-h3{font-size:clamp(26px,2.5vw,34px);letter-spacing:-.04em}
+.hz-diag__arrow em{word-break:break-all}
+@media (max-width:760px){
+  .hz-stage__tag{white-space:normal}
+  .hz-diag__flag{margin:-20px -18px 20px;padding:13px 16px;font-size:15.5px;gap:8px}
+  .hz-diag__flag b{height:28px;padding:0 11px;font-size:14.5px}
+  .z4-fig{padding:18px 14px 20px!important}
+  .z4-fig__n em{font-size:.44em}
 }
