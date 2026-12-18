@@ -1029,3 +1029,117 @@ body.hz-body{margin:0;padding:0;background:#fff}
   .z4-fig{padding:18px 14px 20px!important}
   .z4-fig__n em{font-size:.44em}
 }
+
+/* ============================================================
+   v13 — 자격 아키텍처 카드화·순서 정비 + 3초 진단 2컬럼 재배치 (2026-12-19)
+   ============================================================ */
+
+/* ---------- 04_arch · 상단 리드 팩트 카드 ---------- */
+.z4-archlead{display:flex;flex-direction:column;gap:8px;padding:16px 18px;border:1px solid var(--card-bd);border-left:4px solid var(--green);border-radius:8px;background:#fff;box-shadow:var(--card-sh)}
+.z4-archlead__eq{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.z4-archlead__k{font-size:14.5px;font-weight:800;letter-spacing:.02em;color:var(--green);white-space:nowrap}
+.z4-archlead__t{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--card-bd);border-radius:6px;background:var(--paper);font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.z4-archlead__eq i{font-style:normal;font-weight:800;font-size:16px;line-height:1;color:var(--gold)}
+.z4-archlead__row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.z4-archlead__row p{font-size:15px;line-height:1.55;font-weight:600;color:var(--ink2)}
+.z4-archlead__row b{font-weight:800;color:var(--green);white-space:nowrap}
+.z4-archlead__ex{display:flex;align-items:baseline;gap:8px;padding-top:8px;border-top:1px solid var(--line)}
+.z4-archlead__exk{flex:none;display:inline-flex;align-items:center;height:24px;padding:0 8px;border-radius:4px;background:var(--green);color:#fff;font-size:14.5px;font-weight:800}
+.z4-archlead__ex p{font-size:15px;line-height:1.55;font-weight:600;color:var(--ink2)}
+.z4-archlead__ex b{font-weight:800;color:var(--green);white-space:nowrap}
+
+/* ---------- 04_arch · 도식 열 비율 + 검정 결과 박스 카드화 ---------- */
+@media (min-width:1081px){
+  .z4-arch__grid{grid-template-columns:minmax(0,1fr) 22px minmax(0,1.12fr) 22px minmax(0,1fr) 22px minmax(0,1fr)}
+}
+.z4-ab--out{background:linear-gradient(160deg,#1C231F 0%,#0D110E 100%);border-color:#0D110E}
+.z4-outcards{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+.z4-outcard{position:relative;display:flex;flex-direction:column;gap:6px;padding:13px 12px 13px;border:1px solid rgba(255,255,255,.42);border-radius:8px;background:linear-gradient(155deg,#313D36 0%,#1A201C 50%,#0B0F0C 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -1px 0 rgba(0,0,0,.65),0 12px 20px -12px rgba(0,0,0,.9)}
+.z4-outcard::before{content:'';position:absolute;left:10px;right:10px;top:0;height:2px;border-radius:0 0 2px 2px;background:linear-gradient(90deg,var(--gold-2),rgba(199,164,90,.1))}
+.z4-outcard__flow{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
+.z4-outcard__pick{display:inline-flex;align-items:center;min-height:30px;padding:2px 10px;border-radius:5px;border:1px solid rgba(199,164,90,.65);background:rgba(199,164,90,.18);font-size:15px;font-weight:800;letter-spacing:-.01em;line-height:1.25;color:#F6E4B4;white-space:nowrap}
+.z4-outcard__arw{display:inline-flex;align-items:center;justify-content:center;flex:none;width:22px;height:22px;border-radius:50%;background:var(--gold-2);color:#111411;font-size:14.5px;font-weight:800;line-height:1;transform:rotate(90deg)}
+.z4-outcard__code{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1.05;color:#fff;white-space:nowrap}
+.z4-outcard__name{font-size:15px;font-weight:700;line-height:1.4;letter-spacing:-.01em;color:#fff}
+
+/* ---------- 04_arch · 3대 자격 카드 · 과목 기호 · 안내 카드 ---------- */
+.z4-subh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:40px 0 14px;padding-top:22px;border-top:1px solid var(--line2)}
+.z4-subh__k{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:4px;background:var(--green);color:#fff;font-size:14.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.z4-subh__t{font-size:clamp(20px,1.9vw,26px);line-height:1.25;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+.z4-subh__d{flex:1 1 100%;font-size:15.5px;line-height:1.5;font-weight:600;color:var(--ink2)}
+.z4-tracks{margin-top:0}
+.z4-chain{margin-top:0}
+.z4-notecard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.z4-notecard > div{display:flex;flex-direction:column;gap:3px;padding:13px 16px 14px;border:1px solid var(--card-bd);border-radius:8px;background:#fff;box-shadow:var(--card-sh)}
+.z4-notecard span{font-size:14.5px;font-weight:800;letter-spacing:.06em;color:var(--green)}
+.z4-notecard b{font-size:15px;font-weight:700;line-height:1.5;letter-spacing:-.01em;color:var(--ink)}
+.z4-codes{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.z4-codes li{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px 0 4px;border:1px solid var(--card-bd);border-radius:6px;background:#fff;font-size:14.5px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.z4-codes li em{display:inline-flex;align-items:center;justify-content:center;height:26px;padding:0 8px;border-radius:4px;background:var(--green);color:#fff;font-size:14.5px;font-weight:800;letter-spacing:0}
+
+/* ---------- 3초 HR 직무 진단 · 좌측 선택 + 우측 결과 2컬럼 (≥860px) ---------- */
+.hz-diag{overflow:clip}
+.hz-diag__body{position:relative;display:grid;grid-template-columns:minmax(0,37%) minmax(0,1fr);gap:22px;align-items:start}
+.hz-diag__side{position:sticky;top:88px;display:flex;flex-direction:column;gap:10px;min-width:0;padding:14px 14px 14px;border:1px solid var(--card-bd);border-radius:8px;background:var(--paper)}
+.hz-diag__sidehead{display:flex;align-items:center;justify-content:space-between;gap:4px 10px;flex-wrap:wrap}
+.hz-diag__step{display:inline-flex;align-items:center;gap:7px;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--green)}
+.hz-diag__step i{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-style:normal;font-size:14.5px;font-weight:800}
+.hz-diag__sidehint{font-size:14.5px;font-weight:700;color:var(--green)}
+.hz-diag__side .hz-diag__dist{margin-bottom:0;flex-direction:column;align-items:stretch;gap:6px}
+.hz-diag__side .hz-diag__distbar{flex:0 0 auto;width:100%}
+.hz-diag__pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.hz-diag__btn{min-height:72px;padding:10px 10px 10px 15px;row-gap:6px}
+.hz-diag__btn b{font-size:15px}
+.hz-diag__arrowlink{position:absolute;left:calc(37% - 3px);top:20px;z-index:3;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--gold-2);color:#fff;font-size:15px;font-weight:800;line-height:1;box-shadow:0 0 0 3px #fff}
+.hz-diag__panel{margin-top:0;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);grid-template-areas:"res res" "lead matrix" "flow flow";align-items:stretch;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.hz-diag__resbar{grid-area:res;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;padding:11px 16px 12px;background:var(--ink);color:#fff}
+.hz-diag__resk{display:inline-flex;align-items:center;gap:7px;font-size:15.5px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.hz-diag__resk i{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--gold-2);color:var(--ink);font-style:normal;font-size:14.5px;font-weight:800}
+.hz-diag__resjob{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:700;color:rgba(255,255,255,.88)}
+.hz-diag__resjob em{font-style:normal;font-weight:800;color:var(--gold-2)}
+.hz-diag__resjob b{display:inline-flex;align-items:center;min-height:28px;padding:0 10px;border-radius:4px;background:var(--gold-2);color:var(--ink);font-size:15px;font-weight:800;letter-spacing:-.01em}
+.hz-diag__c--verdict{grid-area:lead;display:block;padding:16px 18px 18px;border-top:4px solid var(--line2)}
+.hz-dv__matrix{grid-area:matrix;min-width:0;padding:16px 18px 18px;border-top:4px solid var(--line2);border-left:1px solid rgba(15,26,20,.1)}
+.hz-diag__panel[data-verdict="grow"] .hz-dv__matrix{background:var(--green-soft);border-top-color:var(--green)}
+.hz-diag__panel[data-verdict="up"] .hz-dv__matrix{background:var(--up-soft);border-top-color:var(--gold-2)}
+.hz-diag__panel[data-verdict="rep"] .hz-dv__matrix{background:var(--rep-soft);border-top-color:var(--rep)}
+.hz-diag__flow{grid-area:flow;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);grid-template-areas:"asis a1 tobe" "a2 a2 a2" "track track track" "skills skills skills";row-gap:12px;padding:16px 18px 18px;border-top:1px solid var(--line)}
+.hz-diag__arrow--b{flex-direction:row;gap:8px}
+.hz-diag__arrow--b .hz-diag__arw{transform:rotate(90deg)}
+.hz-diag__arrow--b em{font-size:14.5px}
+
+/* ---------- 반응형 (v13) ---------- */
+@media (max-width:1080px){
+  .z4-outcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+}
+@media (max-width:1120px){
+  .hz-dmx{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1080px) and (min-width:860px){
+  .hz-diag__btn b{white-space:normal;overflow:visible;text-overflow:clip;font-size:14.5px;line-height:1.25}
+}
+@media (max-width:859.98px){
+  .hz-diag__body{grid-template-columns:1fr;gap:12px}
+  .hz-diag__side{position:static;padding:12px 12px 12px}
+  .hz-diag__arrowlink{display:none}
+  .hz-diag__pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .hz-diag__btn{display:flex;align-items:center;gap:6px;min-height:46px;height:46px;padding:0 10px 0 12px;column-gap:6px}
+  .hz-diag__btn .hz-diag__no{display:none}
+  .hz-diag__btn b{flex:1 1 auto;min-width:0;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hz-diag__btn .hz-diag__tag{flex:none;display:inline-block;width:9px;height:9px;min-height:0;padding:0;border-radius:50%;background:currentColor!important;overflow:hidden;text-indent:-99px;white-space:nowrap;font-size:0;gap:0}
+  .hz-diag__btn .hz-diag__tag i{display:none}
+  .hz-diag__panel{grid-template-columns:1fr;grid-template-areas:"res" "lead" "flow" "matrix";scroll-margin-top:84px}
+  .hz-diag__resbar{padding:10px 14px 11px}
+  .hz-diag__c--verdict{padding:14px 14px 16px}
+  .hz-diag__panel[data-verdict] .hz-dv__matrix{background:#fff;border-top:1px solid var(--line);border-left:0}
+  .hz-dv__matrix{padding:14px 14px 16px}
+  .hz-diag__flow{padding:14px 14px 16px}
+  .z4-notecard{grid-template-columns:1fr;gap:8px}
+  .z4-subh{margin-top:32px;padding-top:18px}
+}
+@media (max-width:760px){
+  .z4-outcards{grid-template-columns:1fr;gap:8px}
+  .z4-outcard__flow{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px}
+  .z4-outcard__arw{transform:none}
+  .z4-outcard__code{font-size:28px}
+}

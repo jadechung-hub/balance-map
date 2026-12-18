@@ -109,14 +109,14 @@
 
   /* ---------- 4. 직무 지도 매트릭스 ---------- */
   var ROLE = {
-    chro: { v: '역할증대 Skill Grow — 직무가 남고 역할이 더 커집니다.', s: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'], c: '코너스톤 과목 + Z-HRBP 전략 과목', cur: ['HR AI 전략 · 비즈니스 감각', '변화관리 · 전략적 사고 · 문제해결'] },
-    hrbp: { v: '역할변화 Skill Upgrade — 직무는 남지만 하는 일이 바뀝니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '현업 리더의 조직 컨설팅을 맡는다'], c: 'Z-HRBP (조직설계 · 변화관리)', cur: ['AI 협업 조직설계 · 인력기획', 'AI 에이전트 · 데이터관리 · 문제해결'] },
-    recruit: { v: '역할대체 Skill Replace — 일이 AI나 다른 직무로 넘어갑니다.', s: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'], c: 'Z-HRM · Z-HRD (재설계 과목)', cur: ['HR 전략 · 제도 설계 · 직무분석', '스킬 기반 채용 · AI 교육설계'] },
-    reward: { v: '역할대체 우세 — 6개 모델 중 3곳이 대체로 봅니다.', s: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', '평가·보상을 AI 분석과 연결한다'], c: 'Z-HRM (평가·보상 설계)', cur: ['평가·보상 시스템 설계 · 임금 투명성', '스킬 기반 직무분석 · 평가'] },
-    learning: { v: '역할대체 Skill Replace — 일이 AI나 다른 직무로 넘어갑니다.', s: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'], c: 'Z-HRD (재설계 과목)', cur: ['스킬맵 기반 교육훈련 · 경력개발', 'AI 리터러시 교육 설계 · 개인화 학습경로'] },
-    ops: { v: '역할변화 · 재설계 — 하는 일이 통째로 바뀝니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', 'HR 서비스를 제품처럼 설계한다'], c: 'Z-HRBP (조직설계 · 변화관리)', cur: ['AI 에이전트 · 데이터관리', 'HR Analytics · 피플 데이터'] },
-    labor: { v: '역할증대 Skill Grow — 6개 모델 모두 역할증대로 봅니다.', s: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'], c: '코너스톤 과목 + Z-HRBP 전략 과목', cur: ['근로관계법 · AI 활용 규제', '변화관리 · 코칭 리더십'] },
-    generalist: { v: '판정이 갈립니다 — 모델에 따라 역할대체로 보는 곳도 있습니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '한 분야 전문성으로 이동한다'], c: 'Z-HRBP 또는 Z-HRM 재설계 과목', cur: ['AI 협업 조직설계 · 인력기획', 'HR 전략 · 제도 설계'] }
+    chro: { v: '역할증대 Skill Grow — 직무는 남고 역할은 더 커집니다.', s: ['AI 분석을 경영 판단에 연결한다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스 체계를 세운다'], c: '코너스톤 과목 + Z-HRBP 전략 과목', cur: ['HR AI 전략 · 비즈니스 감각', '변화관리 · 전략적 사고 · 문제해결'] },
+    hrbp: { v: '역할변화 Skill Upgrade — 직무는 남지만 하는 일이 달라집니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', '현업 리더의 조직 컨설팅을 맡는다'], c: 'Z-HRBP (조직설계 · 변화관리)', cur: ['AI 협업 조직설계 · 인력기획', 'AI 에이전트 · 데이터관리 · 문제해결'] },
+    recruit: { v: '역할대체 Skill Replace — 반복·운영 업무가 AI로 대체되거나 통합됩니다.', s: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', 'AI 교육설계 · 직무분석 역량을 쌓는다'], c: 'Z-HRM · Z-HRD (재설계 과목)', cur: ['HR 전략 · 제도 설계 · 직무분석', '스킬 기반 채용 · AI 교육설계'] },
+    reward: { v: '역할대체 우세 — 6개 모델 중 3곳이 대체로 봅니다.', s: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', '평가·보상을 AI 분석과 연결한다'], c: 'Z-HRM (평가·보상 설계)', cur: ['평가·보상 시스템 설계 · 임금 투명성', '스킬 기반 직무분석 · 평가'] },
+    learning: { v: '역할대체 Skill Replace — 반복·운영 업무가 AI로 대체되거나 통합됩니다.', s: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', 'AI 교육설계 · 직무분석 역량을 쌓는다'], c: 'Z-HRD (재설계 과목)', cur: ['스킬맵 기반 교육훈련 · 경력개발', 'AI 리터러시 교육 설계 · 개인화 학습경로'] },
+    ops: { v: '역할변화 · 재설계 — 하는 일이 전면적으로 재설계됩니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', 'HR 서비스를 제품처럼 설계한다'], c: 'Z-HRBP (조직설계 · 변화관리)', cur: ['AI 에이전트 · 데이터관리', 'HR Analytics · 피플 데이터'] },
+    labor: { v: '역할증대 Skill Grow — 6개 모델 모두 역할증대로 봅니다.', s: ['AI 분석을 경영 판단에 연결한다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스 체계를 세운다'], c: '코너스톤 과목 + Z-HRBP 전략 과목', cur: ['근로관계법 · AI 활용 규제', '변화관리 · 코칭 리더십'] },
+    generalist: { v: '판정이 갈립니다 — 모델에 따라 역할대체로 보는 곳도 있습니다.', s: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', '한 분야의 전문성으로 이동한다'], c: 'Z-HRBP 또는 Z-HRM 재설계 과목', cur: ['AI 협업 조직설계 · 인력기획', 'HR 전략 · 제도 설계'] }
   };
   var mx = $('#hz-mx');
   if (mx) {
@@ -170,90 +170,98 @@
   /* ---------- 5-b. 3초 HR 직무 진단 (8개 직무 판정) ---------- */
   var DT = {
     chro: {
+      nm: 'CHRO',
       j: 'grow', jt: '역할증대', en: 'Skill Grow', meaning: '직무가 남고 역할이 더 커집니다.',
       count: '6개 모델 모두 역할증대·확대로 판정했습니다.',
       models: ['grow', 'grow', 'grow', 'grow', 'grow', 'grow'],
       ml: ['증대·확대', '증대·확대', '증대·확대', '증대·확대', '증대·확대', '증대·확대'],
       asis: '부서를 운영하고 결재하는 관리자',
       tobe: 'AI 분석을 경영 판단으로 바꾸는 인사 전략가',
-      skills: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'],
+      skills: ['AI 분석을 경영 판단에 연결한다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스 체계를 세운다'],
       code: 'Z-HRBP', track: 'HRBP 컨설턴트', course: '코너스톤 과목 + Z-HRBP 전략 과목',
       cur: ['HR AI 전략 · 비즈니스 감각', '변화관리 · 전략적 사고 · 문제해결'], anchor: 'hz-track-hrbp'
     },
     hrbp: {
+      nm: 'HRBP',
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
       count: '6개 모델 중 5곳이 역할변화로 판정했습니다.',
       models: ['up', 'grow', 'up', 'up', 'up', 'up'],
       ml: ['역할변화', '증대·AI보강', '역할변화', '역할변화', '역할변화', '변화·세분화'],
-      asis: '현업의 요청을 받아 처리하는 창구',
+      asis: '현업의 요청을 받아 처리하는 실무 창구',
       tobe: '데이터로 문제를 찾고 조직을 설계하는 파트너',
-      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '현업 리더의 조직 컨설팅을 맡는다'],
+      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', '현업 리더의 조직 컨설팅을 맡는다'],
       code: 'Z-HRBP', track: 'HRBP 컨설턴트', course: 'Z-HRBP 조직설계 · 변화관리',
       cur: ['AI 협업 조직설계 · 인력기획', 'AI 에이전트 · 데이터관리 · 문제해결'], anchor: 'hz-track-hrbp'
     },
     recruit: {
-      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
+      nm: '채용 담당',
+      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '반복·운영 업무가 AI로 대체되거나 통합됩니다.',
       count: '6개 모델 중 4곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'grow', 'rep'],
       ml: ['대체·이관', '증대·AI보강', '대체·통합', '대체·통합', '증대·AI보강', '대체·통합'],
       asis: '공고·서류·면접을 직접 운영하는 담당자',
       tobe: '스킬 기반 채용과 AI 면접을 설계하는 사람',
-      skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'],
+      skills: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', 'AI 교육설계 · 직무분석 역량을 쌓는다'],
       code: 'Z-HRM', track: 'HRM 전문가', course: 'Z-HRM · Z-HRD 재설계 과목',
       cur: ['HR 전략 · 제도 설계 · 직무분석', '스킬 기반 채용 · AI 교육설계'], anchor: 'hz-track-hrm'
     },
     reward: {
-      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
-      count: '판정이 갈립니다 — 3곳 역할대체 · 3곳 역할증대. 12쪽은 역할대체로 묶었습니다.',
+      nm: '총보상',
+      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '반복·운영 업무가 AI로 대체되거나 통합됩니다.',
+      count: '판정이 갈립니다 — 역할대체 3곳 · 역할증대 3곳. 이 페이지에서는 역할대체로 묶었습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'grow', 'grow'],
       ml: ['대체·이관', '역할증대', '대체·통합', '대체·분석', '증대·AI보강', '증대·AI보강'],
       asis: '연봉 조정과 평가 운영을 처리하는 담당자',
       tobe: '스킬·성과 데이터로 보상 제도를 설계하는 전문가',
-      skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', '평가·보상을 AI 분석과 연결한다'],
+      skills: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', '평가·보상을 AI 분석과 연결한다'],
       code: 'Z-HRM', track: 'HRM 전문가 · 평가·보상 설계', course: 'Z-HRM 재설계 과목',
       cur: ['평가·보상 시스템 설계 · 임금 투명성', '스킬 기반 직무분석 · 평가'], anchor: 'hz-track-hrm'
     },
     learning: {
-      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
+      nm: '교육·조직개발',
+      j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '반복·운영 업무가 AI로 대체되거나 통합됩니다.',
       count: '6개 모델 중 4곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'up', 'rep'],
       ml: ['대체·분산', '증대·AI보강', '대체·통합', '대체·통합', '역할변화', '대체·통합'],
       asis: '교육 과정과 콘텐츠를 운영하는 담당자',
       tobe: '스킬맵으로 학습경로를 설계하는 HRD 컨설턴트',
-      skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'],
+      skills: ['AI로 대체될 업무를 먼저 정리한다', '스킬 기반 인재관리 체계로 전환한다', 'AI 교육설계 · 직무분석 역량을 쌓는다'],
       code: 'Z-HRD', track: 'HRD 컨설턴트', course: 'Z-HRD 재설계 과목',
       cur: ['스킬맵 기반 교육훈련 · 경력개발', 'AI 리터러시 교육 설계 · 개인화 학습경로'], anchor: 'hz-track-hrd'
     },
     ops: {
+      nm: 'HR 운영·서비스',
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
-      count: '6개 모델 중 4곳이 재설계·변환으로, 1곳이 역할대체로 판정했습니다.',
+      count: '6개 모델 중 4곳이 재설계·변환, 1곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'up', 'up', 'up', 'up'],
       ml: ['대체·이관', '증대·전환', '재설계·변환', '재설계·기술', '재설계·변환', '재설계·제품화'],
       asis: '행정·급여·근태를 처리하는 운영 담당자',
       tobe: 'HR 서비스를 AI 에이전트로 제품화하는 설계자',
-      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', 'HR 서비스를 제품처럼 설계한다'],
+      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', 'HR 서비스를 제품처럼 설계한다'],
       code: 'Z-HRBP', track: 'HRBP 컨설턴트', course: 'Z-HRBP 조직설계 · 변화관리',
       cur: ['AI 에이전트 · 데이터관리', 'HR Analytics · 피플 데이터'], anchor: 'hz-track-hrbp'
     },
     labor: {
+      nm: '노사관계',
       j: 'grow', jt: '역할증대', en: 'Skill Grow', meaning: '직무가 남고 역할이 더 커집니다.',
       count: '6개 모델 모두 역할증대로 판정했습니다.',
       models: ['grow', 'grow', 'grow', 'grow', 'grow', 'grow'],
       ml: ['공유·지원', '역할증대', '증대·확대', '증대·AI보강', '증대·AI보강', '증대·집중'],
-      asis: '근로관계 이슈를 처리하고 노조를 대응하는 담당자',
+      asis: '근로관계 이슈를 처리하고 노조 대응을 맡는 담당자',
       tobe: 'AI 윤리·거버넌스와 갈등 조정을 설계하는 전문가',
-      skills: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'],
+      skills: ['AI 분석을 경영 판단에 연결한다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스 체계를 세운다'],
       code: 'Z-HRBP', track: 'HRBP 컨설턴트', course: '코너스톤 과목 + Z-HRBP 전략 과목',
       cur: ['근로관계법 · AI 활용 규제', '변화관리 · 코칭 리더십'], anchor: 'hz-track-hrbp'
     },
     generalist: {
+      nm: 'HR 제너럴리스트',
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
       count: '판정이 갈립니다 — 3곳 역할변화 · 2곳 역할대체 · 1곳 역할증대.',
       models: ['up', 'grow', 'rep', 'rep', 'up', 'up'],
       ml: ['역할변화', '증대·AI보강', '역할대체', '대체·전문화', '변화·통합', '변화·세분화'],
       asis: '채용부터 평가·교육까지 혼자 처리하는 HR 한 사람',
-      tobe: '한 분야 전문성으로 이동해 조직 문제를 푸는 사람',
-      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '한 분야 전문성으로 이동한다'],
+      tobe: '한 분야의 전문성으로 이동해 조직 문제를 해결하는 사람',
+      skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 설계한다', '한 분야의 전문성으로 이동한다'],
       code: 'Z-HRBP', track: 'HRBP 컨설턴트', course: 'Z-HRBP 또는 Z-HRM 재설계 과목',
       cur: ['AI 협업 조직설계 · 인력기획', 'HR 전략 · 제도 설계'], anchor: 'hz-track-hrbp'
     }
@@ -266,11 +274,12 @@
     var dgMatch = $('#hz-diag-match'), dgTicks = $('#hz-diag-gticks'), dgDist = $$('.hz-ds');
     var dgAsis = $('#hz-diag-asis'), dgTobe = $('#hz-diag-tobe'), dgSkills = $('#hz-diag-skills');
     var dgCode = $('#hz-diag-code'), dgTrack = $('#hz-diag-track'), dgCourse = $('#hz-diag-course');
-    var dgCur = $('#hz-diag-cur'), dgGo = $('#hz-diag-go');
+    var dgCur = $('#hz-diag-cur'), dgGo = $('#hz-diag-go'), dgNow = $('#hz-diag-now');
     var dgBtns = $$('.hz-diag__btn');
-    var paintDiag = function (key) {
+    var paintDiag = function (key, fromUser) {
       var d = DT[key];
       if (!d) return;
+      if (dgNow && d.nm) dgNow.textContent = d.nm;
       dgBtns.forEach(function (b) {
         var on = b.getAttribute('data-diag') === key;
         b.classList.toggle('is-on', on);
@@ -313,11 +322,19 @@
       diagPanel.classList.remove('is-swap');
       void diagPanel.offsetWidth;
       diagPanel.classList.add('is-swap');
+      if (fromUser && window.matchMedia && window.matchMedia('(max-width:859.98px)').matches) {
+        var pr = diagPanel.getBoundingClientRect();
+        if (pr.top < 72 || pr.top > window.innerHeight * 0.5) {
+          var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+          try { diagPanel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
+          catch (e) { diagPanel.scrollIntoView(); }
+        }
+      }
     };
     dgBtns.forEach(function (b) {
-      b.addEventListener('click', function () { paintDiag(b.getAttribute('data-diag')); });
+      b.addEventListener('click', function () { paintDiag(b.getAttribute('data-diag'), true); });
     });
-    paintDiag('recruit');
+    paintDiag('recruit', false);
   }
 
   /* ---------- 6. 아코디언 ---------- */
