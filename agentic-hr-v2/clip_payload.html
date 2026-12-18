@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>clip</title>
+<style>html,body{margin:0;height:100%}textarea{width:100%;height:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,monospace;border:0}</style>
+</head><body>
+<textarea id="t" spellcheck="false" aria-hidden="true" tabindex="-1"></textarea>
+<script>
+fetch('payload.txt?v=' + Date.now(), {cache:'no-store'}).then(r=>r.text()).then(t=>{
+  var e=document.getElementById('t'); e.value=t; e.focus(); e.setSelectionRange(0,0);
+});
+</script>
+</body></html>
