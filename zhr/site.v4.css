@@ -1133,13 +1133,16 @@ body.hz-body{margin:0;padding:0;background:#fff}
   .hz-diag__c--verdict{padding:14px 14px 16px}
   .hz-diag__panel[data-verdict] .hz-dv__matrix{background:#fff;border-top:1px solid var(--line);border-left:0}
   .hz-dv__matrix{padding:14px 14px 16px}
-  .hz-diag__flow{padding:14px 14px 16px}
+  .hz-diag__flow{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);padding:14px 12px 16px}
+  .hz-diag__stage{padding:10px 9px 11px}
   .z4-notecard{grid-template-columns:1fr;gap:8px}
   .z4-subh{margin-top:32px;padding-top:18px}
 }
 @media (max-width:760px){
   .z4-outcards{grid-template-columns:1fr;gap:8px}
-  .z4-outcard__flow{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px}
-  .z4-outcard__arw{transform:none}
-  .z4-outcard__code{font-size:28px}
+  .z4-outcard{padding:11px 8px 12px;gap:5px}
+  .z4-outcard__flow{flex-direction:row;align-items:center;flex-wrap:wrap;gap:5px}
+  .z4-outcard__pick{min-height:28px;padding:2px 7px;font-size:14.5px}
+  .z4-outcard__arw{width:20px;height:20px;font-size:14.5px;transform:none}
+  .z4-outcard__code{font-size:23px}
 }
