@@ -1,5 +1,5 @@
 <!-- Z-HR 인사 전문가 자격과정 1기 · v4 화이트 아키텍처 · 아임웹 코드 위젯 본문 (사이트 상단/하단 사용) · 2026-12-18 -->
-<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=8">
+<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=9">
 <div class="hz-root">
 <section class="z4-hero" id="hz-top">
   <div class="z4-wrap">
@@ -31,7 +31,7 @@
           <a class="z4-btn z4-btn--line z4-btn--lg" href="#hz-apply">1기 모집 요강</a>
           <a class="z4-btn z4-btn--line z4-btn--lg" href="#hz-arch">자격 아키텍처 보기</a>
         </div>
-        <p class="z4-hero__briefing"><b>사전 설명회</b> 1월 20일(수) · 2월 10일(수) 오후 7시 <i>|</i> 참여 시 <b>정태희 대표 직강 「미래 HR 리스킬링」</b> 강연 진행</p>
+        <p class="z4-hero__briefing"><b>사전 설명회</b> 1월 20일(수) · 2월 10일(수) 오후 7시~9시 <i>|</i> 참여 시 <b>정태희 대표 직강 「미래 HR 리스킬링」</b> 강연 진행</p>
       </div>
 
       <div class="z4-hero__film">
@@ -107,53 +107,85 @@
         </div>
       </div>
 
-      <div class="hz-diag__pick" role="group" aria-label="HR 직무 선택">
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="chro"><span class="hz-diag__no">01</span><b>CHRO</b><span class="hz-diag__tag hz-tg--grow">역할증대</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="hrbp"><span class="hz-diag__no">02</span><b>HRBP</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
-        <button class="hz-diag__btn is-on" type="button" aria-pressed="true" data-diag="recruit"><span class="hz-diag__no">03</span><b>채용 담당</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="reward"><span class="hz-diag__no">04</span><b>총보상</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="learning"><span class="hz-diag__no">05</span><b>교육·조직개발</b><span class="hz-diag__tag hz-tg--rep">역할대체</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="ops"><span class="hz-diag__no">06</span><b>HR 운영·서비스</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="labor"><span class="hz-diag__no">07</span><b>노사관계</b><span class="hz-diag__tag hz-tg--grow">역할증대</span></button>
-        <button class="hz-diag__btn" type="button" aria-pressed="false" data-diag="generalist"><span class="hz-diag__no">08</span><b>HR 제너럴리스트</b><span class="hz-diag__tag hz-tg--up">역할변화</span></button>
+      <div class="hz-diag__dist">
+        <div class="hz-diag__distbar" id="hz-diag-distbar" aria-hidden="true">
+          <span class="hz-ds hz-ds--grow is-on" data-diag="chro">01</span>
+          <span class="hz-ds hz-ds--up" data-diag="hrbp">02</span>
+          <span class="hz-ds hz-ds--rep" data-diag="recruit">03</span>
+          <span class="hz-ds hz-ds--rep" data-diag="reward">04</span>
+          <span class="hz-ds hz-ds--rep" data-diag="learning">05</span>
+          <span class="hz-ds hz-ds--up" data-diag="ops">06</span>
+          <span class="hz-ds hz-ds--grow" data-diag="labor">07</span>
+          <span class="hz-ds hz-ds--up" data-diag="generalist">08</span>
+        </div>
+        <div class="hz-diag__distleg">
+          <span><i class="hz-sw hz-sw--grow"></i>역할증대 <b>2</b></span>
+          <span><i class="hz-sw hz-sw--up"></i>역할변화 <b>3</b></span>
+          <span><i class="hz-sw hz-sw--rep"></i>역할대체 <b>3</b></span>
+        </div>
       </div>
 
-      <div class="hz-diag__panel" id="hz-diag-panel" aria-live="polite">
+      <div class="hz-diag__pick" role="group" aria-label="HR 직무 선택">
+        <button class="hz-diag__btn hz-diag__btn--grow" type="button" aria-pressed="false" data-diag="chro"><span class="hz-diag__no">01</span><b>CHRO</b><span class="hz-diag__tag hz-tg--grow"><i></i>역할증대</span></button>
+        <button class="hz-diag__btn hz-diag__btn--up" type="button" aria-pressed="false" data-diag="hrbp"><span class="hz-diag__no">02</span><b>HRBP</b><span class="hz-diag__tag hz-tg--up"><i></i>역할변화</span></button>
+        <button class="hz-diag__btn hz-diag__btn--rep is-on" type="button" aria-pressed="true" data-diag="recruit"><span class="hz-diag__no">03</span><b>채용 담당</b><span class="hz-diag__tag hz-tg--rep"><i></i>역할대체</span></button>
+        <button class="hz-diag__btn hz-diag__btn--rep" type="button" aria-pressed="false" data-diag="reward"><span class="hz-diag__no">04</span><b>총보상</b><span class="hz-diag__tag hz-tg--rep"><i></i>역할대체</span></button>
+        <button class="hz-diag__btn hz-diag__btn--rep" type="button" aria-pressed="false" data-diag="learning"><span class="hz-diag__no">05</span><b>교육·조직개발</b><span class="hz-diag__tag hz-tg--rep"><i></i>역할대체</span></button>
+        <button class="hz-diag__btn hz-diag__btn--up" type="button" aria-pressed="false" data-diag="ops"><span class="hz-diag__no">06</span><b>HR 운영·서비스</b><span class="hz-diag__tag hz-tg--up"><i></i>역할변화</span></button>
+        <button class="hz-diag__btn hz-diag__btn--grow" type="button" aria-pressed="false" data-diag="labor"><span class="hz-diag__no">07</span><b>노사관계</b><span class="hz-diag__tag hz-tg--grow"><i></i>역할증대</span></button>
+        <button class="hz-diag__btn hz-diag__btn--up" type="button" aria-pressed="false" data-diag="generalist"><span class="hz-diag__no">08</span><b>HR 제너럴리스트</b><span class="hz-diag__tag hz-tg--up"><i></i>역할변화</span></button>
+      </div>
+
+      <div class="hz-diag__panel" id="hz-diag-panel" data-verdict="rep" aria-live="polite">
         <div class="hz-diag__c hz-diag__c--verdict is-rep" id="hz-diag-verdict">
-          <span class="hz-k">AI 영향도 · 판정</span>
-          <p class="hz-diag__jd"><b id="hz-diag-j">역할대체</b><em id="hz-diag-en">Skill Replace</em></p>
-          <p class="hz-diag__meaning" id="hz-diag-meaning">일이 AI나 다른 직무로 넘어갑니다.</p>
-          <div class="hz-diag__models" id="hz-diag-models"></div>
-          <p class="hz-diag__legend">왼쪽부터 Wowledge · Bain · Deloitte · McKinsey · PwC · Gartner</p>
-          <p class="hz-diag__count" id="hz-diag-count">6개 모델 중 4곳이 역할대체로 판정했습니다.</p>
-        </div>
-
-        <div class="hz-diag__c hz-diag__c--move">
-          <span class="hz-k">지금 바뀌어야 할 역할 전환</span>
-          <div class="hz-diag__ab">
-            <div><span>As-Is · 지금</span><p id="hz-diag-asis">공고·서류·면접을 직접 운영하는 담당자</p></div>
-            <span class="hz-diag__arw" aria-hidden="true">→</span>
-            <div><span>To-Be · 옮겨 갈 자리</span><p id="hz-diag-tobe">스킬 기반 채용과 AI 면접을 설계하는 사람</p></div>
+          <div class="hz-dv__lead">
+            <span class="hz-k">AI 영향도 · 판정</span>
+            <p class="hz-diag__jd"><b id="hz-diag-j">역할대체</b><em id="hz-diag-en">Skill Replace</em></p>
+            <p class="hz-diag__meaning" id="hz-diag-meaning">일이 AI나 다른 직무로 넘어갑니다.</p>
+            <div class="hz-dv__gauge">
+              <div class="hz-dv__ghead"><span class="hz-dv__gk">모델 합의</span><span class="hz-dv__gv"><b id="hz-diag-match">4</b><i>/ 6곳 일치</i></span></div>
+              <div class="hz-dv__gticks" id="hz-diag-gticks" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <p class="hz-diag__count" id="hz-diag-count">6개 모델 중 4곳이 역할대체로 판정했습니다.</p>
           </div>
-          <span class="hz-k hz-diag__klabel">요구 스킬</span>
-          <ul class="hz-diag__skills" id="hz-diag-skills">
-            <li>넘어갈 업무를 먼저 정리한다</li>
-            <li>스킬 기반 인재관리로 옮긴다</li>
-            <li>AI 교육설계·직무분석을 배운다</li>
-          </ul>
+          <div class="hz-dv__matrix">
+            <span class="hz-k">6개 글로벌 모델 · 판정 매트릭스</span>
+            <div class="hz-dmx" id="hz-diag-models"></div>
+            <p class="hz-diag__legend"><i class="hz-sw hz-sw--grow"></i>역할증대<i class="hz-sw hz-sw--up"></i>역할변화<i class="hz-sw hz-sw--rep"></i>역할대체 · 진한 칸 = 같은 판정</p>
+          </div>
         </div>
 
-        <div class="hz-diag__c hz-diag__c--track">
-          <span class="hz-k">추천 Z-HR 자격 트랙</span>
-          <p class="hz-diag__track"><b id="hz-diag-code">Z-HRM</b><span id="hz-diag-track">HRM 전문가</span></p>
-          <p class="hz-diag__course" id="hz-diag-course">Z-HRM · Z-HRD 재설계 과목</p>
-          <ul class="hz-diag__cur" id="hz-diag-cur">
-            <li>HR 전략·제도 설계 · 직무분석</li>
-            <li>스킬 기반 채용 · AI 교육설계</li>
-          </ul>
-          <div class="hz-diag__cta">
-            <a class="z4-btn z4-btn--green" id="hz-diag-go" href="#hz-track-hrm">트랙 자세히 보기 <span aria-hidden="true">→</span></a>
-            <a class="z4-btn z4-btn--line" href="#hz-apply">모집 요강 보기</a>
+        <div class="hz-diag__flow">
+          <div class="hz-diag__stage hz-diag__stage--asis">
+            <span class="hz-stage__tag"><i>1</i>AS-IS · 지금</span>
+            <p id="hz-diag-asis">공고·서류·면접을 직접 운영하는 담당자</p>
+          </div>
+          <div class="hz-diag__arrow hz-diag__arrow--a" aria-hidden="true"><span class="hz-diag__arw">→</span><em>역할전환</em></div>
+          <div class="hz-diag__stage hz-diag__stage--tobe">
+            <span class="hz-stage__tag"><i>2</i>TO-BE · AI 시대 역할</span>
+            <p id="hz-diag-tobe">스킬 기반 채용과 AI 면접을 설계하는 사람</p>
+          </div>
+          <div class="hz-diag__arrow hz-diag__arrow--b" aria-hidden="true"><span class="hz-diag__arw">→</span><em>Z-HR 트랙</em></div>
+          <div class="hz-diag__stage hz-diag__stage--track">
+            <span class="hz-stage__tag"><i>3</i>연결 Z-HR 트랙</span>
+            <p class="hz-diag__track"><b id="hz-diag-code">Z-HRM</b><span id="hz-diag-track">HRM 전문가</span></p>
+            <p class="hz-diag__course" id="hz-diag-course">Z-HRM · Z-HRD 재설계 과목</p>
+            <ul class="hz-diag__cur" id="hz-diag-cur">
+              <li>HR 전략·제도 설계 · 직무분석</li>
+              <li>스킬 기반 채용 · AI 교육설계</li>
+            </ul>
+            <div class="hz-diag__cta">
+              <a class="z4-btn z4-btn--green" id="hz-diag-go" href="#hz-track-hrm">트랙 자세히 보기 <span aria-hidden="true">→</span></a>
+              <a class="z4-btn z4-btn--line" href="#hz-apply">모집 요강 보기</a>
+            </div>
+          </div>
+          <div class="hz-diag__skills-wrap">
+            <span class="hz-k">요구 스킬</span>
+            <ul class="hz-diag__skills" id="hz-diag-skills">
+              <li>넘어갈 업무를 먼저 정리한다</li>
+              <li>스킬 기반 인재관리로 옮긴다</li>
+              <li>AI 교육설계 · 직무분석을 배운다</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -1175,7 +1207,7 @@
         <div class="z4-spec__row"><span class="hk">주관</span><span class="hv">리박스컨설팅 × 한국인사관리협회<small>공동 기획 · 공동 운영 · 공동 인증</small></span></div>
         <div class="z4-spec__row"><span class="hk">교육 장소</span><span class="hv">re:Space (서울 성수동)</span></div>
         <div class="z4-spec__row"><span class="hk">신청 마감</span><span class="hv"><em>2027. 2. 20</em></span></div>
-        <div class="z4-spec__row"><span class="hk">사전 설명회</span><span class="hv"><b>1월 20일(수) · 2월 10일(수) 오후 7시</b> <em>무료</em><small>참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행 · 참석은 선택, 신청 전 과정 상담</small></span></div>
+        <div class="z4-spec__row"><span class="hk">사전 설명회</span><span class="hv"><b>1월 20일(수) · 2월 10일(수) 오후 7시~9시</b> <em>무료</em><small>참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행 · 참석은 선택, 신청 전 과정 상담</small></span></div>
         <div class="z4-spec__row"><span class="hk">문의</span><span class="hv">rebox@rebox.asia · 02-501-7379</span></div>
       </div>
 
@@ -1199,7 +1231,7 @@
     <div class="z4-brief">
       <div class="z4-brief__txt">
         <span class="z4-brief__k">사전 설명회 <i>·</i> 무료</span>
-        <h3 class="z4-brief__h">1월 20일(수) · 2월 10일(수) 오후 7시 <i>|</i> 참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행</h3>
+        <h3 class="z4-brief__h">1월 20일(수) · 2월 10일(수) 오후 7시~9시 <i>|</i> 참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행</h3>
         <p class="z4-brief__s">서울특별시 성동구 아차산로17길 48 성수SK V1센터 1동 617호 (re:BOX Consulting) · 넉넉한 주차 · 2시간 무료 주차 지원</p>
       </div>
       <a class="z4-btn z4-btn--green z4-btn--lg" href="https://www.rebox.asia/shop_view/?idx=260" target="_blank" rel="noopener">설명회 참여하기 <span aria-hidden="true">→</span></a>
@@ -1313,12 +1345,12 @@
           <a class="z4-btn z4-btn--green z4-btn--lg" href="#hz-apply">1기 모집 요강 <span aria-hidden="true">→</span></a>
           <a class="z4-btn z4-btn--line z4-btn--lg" href="https://www.rebox.asia/shop_view/?idx=260" target="_blank" rel="noopener">설명회 참여하기 <span aria-hidden="true">→</span></a>
         </div>
-        <p class="z4-close__brief"><b>사전 설명회</b> 1월 20일(수) · 2월 10일(수) 오후 7시 <i>|</i> 참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행</p>
+        <p class="z4-close__brief"><b>사전 설명회</b> 1월 20일(수) · 2월 10일(수) 오후 7시~9시 <i>|</i> 참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연 진행</p>
       </div>
       <div class="z4-close__side">
         <div class="z4-facts">
           <div><dt>개강</dt><dd><b>2027. 3. 5</b></dd></div>
-          <div><dt>설명회</dt><dd><b>1월 20일(수) · 2월 10일(수)</b> 오후 7시<br>참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연</dd></div>
+          <div><dt>설명회</dt><dd><b>1월 20일(수) · 2월 10일(수)</b> 오후 7시~9시<br>참여 시 정태희 대표 직강 「미래 HR 리스킬링」 강연</dd></div>
           <div><dt>정원</dt><dd>기수당 <b>15명 내외</b></dd></div>
           <div><dt>수강료</dt><dd><b>350만원</b> (월 35만원 × 10회)</dd></div>
           <div><dt>문의</dt><dd>rebox@rebox.asia · 02-501-7379</dd></div>
@@ -1329,4 +1361,4 @@
   </div>
 </section>
 </div>
-<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=8"></script>
+<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=9"></script>

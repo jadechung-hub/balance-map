@@ -173,6 +173,7 @@
       j: 'grow', jt: '역할증대', en: 'Skill Grow', meaning: '직무가 남고 역할이 더 커집니다.',
       count: '6개 모델 모두 역할증대·확대로 판정했습니다.',
       models: ['grow', 'grow', 'grow', 'grow', 'grow', 'grow'],
+      ml: ['증대·확대', '증대·확대', '증대·확대', '증대·확대', '증대·확대', '증대·확대'],
       asis: '부서를 운영하고 결재하는 관리자',
       tobe: 'AI 분석을 경영 판단으로 바꾸는 인사 전략가',
       skills: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'],
@@ -183,6 +184,7 @@
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
       count: '6개 모델 중 5곳이 역할변화로 판정했습니다.',
       models: ['up', 'grow', 'up', 'up', 'up', 'up'],
+      ml: ['역할변화', '증대·AI보강', '역할변화', '역할변화', '역할변화', '변화·세분화'],
       asis: '현업의 요청을 받아 처리하는 창구',
       tobe: '데이터로 문제를 찾고 조직을 설계하는 파트너',
       skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '현업 리더의 조직 컨설팅을 맡는다'],
@@ -193,6 +195,7 @@
       j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
       count: '6개 모델 중 4곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'grow', 'rep'],
+      ml: ['대체·이관', '증대·AI보강', '대체·통합', '대체·통합', '증대·AI보강', '대체·통합'],
       asis: '공고·서류·면접을 직접 운영하는 담당자',
       tobe: '스킬 기반 채용과 AI 면접을 설계하는 사람',
       skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'],
@@ -203,6 +206,7 @@
       j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
       count: '판정이 갈립니다 — 3곳 역할대체 · 3곳 역할증대. 12쪽은 역할대체로 묶었습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'grow', 'grow'],
+      ml: ['대체·이관', '역할증대', '대체·통합', '대체·분석', '증대·AI보강', '증대·AI보강'],
       asis: '연봉 조정과 평가 운영을 처리하는 담당자',
       tobe: '스킬·성과 데이터로 보상 제도를 설계하는 전문가',
       skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', '평가·보상을 AI 분석과 연결한다'],
@@ -213,6 +217,7 @@
       j: 'rep', jt: '역할대체', en: 'Skill Replace', meaning: '일이 AI나 다른 직무로 넘어갑니다.',
       count: '6개 모델 중 4곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'rep', 'rep', 'up', 'rep'],
+      ml: ['대체·분산', '증대·AI보강', '대체·통합', '대체·통합', '역할변화', '대체·통합'],
       asis: '교육 과정과 콘텐츠를 운영하는 담당자',
       tobe: '스킬맵으로 학습경로를 설계하는 HRD 컨설턴트',
       skills: ['넘어갈 업무를 먼저 정리한다', '스킬 기반 인재관리로 옮긴다', 'AI 교육설계 · 직무분석을 배운다'],
@@ -223,6 +228,7 @@
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
       count: '6개 모델 중 4곳이 재설계·변환으로, 1곳이 역할대체로 판정했습니다.',
       models: ['rep', 'grow', 'up', 'up', 'up', 'up'],
+      ml: ['대체·이관', '증대·전환', '재설계·변환', '재설계·기술', '재설계·변환', '재설계·제품화'],
       asis: '행정·급여·근태를 처리하는 운영 담당자',
       tobe: 'HR 서비스를 AI 에이전트로 제품화하는 설계자',
       skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', 'HR 서비스를 제품처럼 설계한다'],
@@ -233,6 +239,7 @@
       j: 'grow', jt: '역할증대', en: 'Skill Grow', meaning: '직무가 남고 역할이 더 커집니다.',
       count: '6개 모델 모두 역할증대로 판정했습니다.',
       models: ['grow', 'grow', 'grow', 'grow', 'grow', 'grow'],
+      ml: ['공유·지원', '역할증대', '증대·확대', '증대·AI보강', '증대·AI보강', '증대·집중'],
       asis: '근로관계 이슈를 처리하고 노조를 대응하는 담당자',
       tobe: 'AI 윤리·거버넌스와 갈등 조정을 설계하는 전문가',
       skills: ['AI 분석을 경영 판단에 쓴다', '신뢰·갈등 조정 역량을 키운다', 'AI 윤리·거버넌스를 세운다'],
@@ -243,6 +250,7 @@
       j: 'up', jt: '역할변화', en: 'Skill Upgrade', meaning: '직무는 남지만 하는 일이 바뀝니다.',
       count: '판정이 갈립니다 — 3곳 역할변화 · 2곳 역할대체 · 1곳 역할증대.',
       models: ['up', 'grow', 'rep', 'rep', 'up', 'up'],
+      ml: ['역할변화', '증대·AI보강', '역할대체', '대체·전문화', '변화·통합', '변화·세분화'],
       asis: '채용부터 평가·교육까지 혼자 처리하는 HR 한 사람',
       tobe: '한 분야 전문성으로 이동해 조직 문제를 푸는 사람',
       skills: ['반복 업무를 AI 에이전트에 맡긴다', '데이터로 문제를 찾고 해법을 낸다', '한 분야 전문성으로 이동한다'],
@@ -250,10 +258,12 @@
       cur: ['AI 협업 조직설계 · 인력기획', 'HR 전략 · 제도 설계'], anchor: 'hz-track-hrbp'
     }
   };
+  var DMODELS = ['Wowledge', 'Bain', 'Deloitte', 'McKinsey', 'PwC', 'Gartner'];
   var diagPanel = $('#hz-diag-panel');
   if (diagPanel) {
     var dgVerdict = $('#hz-diag-verdict'), dgJ = $('#hz-diag-j'), dgEn = $('#hz-diag-en');
     var dgMeaning = $('#hz-diag-meaning'), dgCount = $('#hz-diag-count'), dgModels = $('#hz-diag-models');
+    var dgMatch = $('#hz-diag-match'), dgTicks = $('#hz-diag-gticks'), dgDist = $$('.hz-ds');
     var dgAsis = $('#hz-diag-asis'), dgTobe = $('#hz-diag-tobe'), dgSkills = $('#hz-diag-skills');
     var dgCode = $('#hz-diag-code'), dgTrack = $('#hz-diag-track'), dgCourse = $('#hz-diag-course');
     var dgCur = $('#hz-diag-cur'), dgGo = $('#hz-diag-go');
@@ -267,13 +277,28 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       dgVerdict.className = 'hz-diag__c hz-diag__c--verdict is-' + d.j;
+      diagPanel.setAttribute('data-verdict', d.j);
       dgJ.textContent = d.jt;
       dgEn.textContent = d.en;
       dgMeaning.textContent = d.meaning;
       dgCount.textContent = d.count;
-      dgModels.innerHTML = d.models.map(function (m) {
-        return '<i class="hz-dm hz-dm--' + m + '"></i>';
+      var agree = 0;
+      dgModels.innerHTML = d.models.map(function (m, i) {
+        var on = m === d.j;
+        if (on) agree++;
+        return '<div class="hz-dmx__c hz-dmx__c--' + m + (on ? ' is-agree' : '') + '">' +
+          '<span class="hz-dmx__n">' + DMODELS[i] + '</span>' +
+          '<span class="hz-dmx__v"><i class="hz-dmx__dot"></i>' + d.ml[i] + '</span></div>';
       }).join('');
+      if (dgMatch) dgMatch.textContent = agree;
+      if (dgTicks) {
+        var tk = '';
+        for (var ti = 0; ti < 6; ti++) tk += '<i' + (ti < agree ? ' class="is-on"' : '') + '></i>';
+        dgTicks.innerHTML = tk;
+      }
+      dgDist.forEach(function (s) {
+        s.classList.toggle('is-on', s.getAttribute('data-diag') === key);
+      });
       dgAsis.textContent = d.asis;
       dgTobe.textContent = d.tobe;
       dgSkills.innerHTML = d.skills.map(function (s) { return '<li>' + s + '</li>'; }).join('');
