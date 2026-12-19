@@ -5,9 +5,9 @@
 
 @font-face{font-family:'HZPre';font-weight:45 920;font-style:normal;font-display:swap;
   src:url('https://jadechung-hub.github.io/balance-map/zhr/pretendard.woff2') format('woff2-variations'),url('https://jadechung-hub.github.io/balance-map/zhr/pretendard.woff2') format('woff2')}
-@font-face{font-family:'HZNoto';font-weight:400;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-r.woff') format('woff')}
-@font-face{font-family:'HZNoto';font-weight:700 900;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-b.woff') format('woff')}
-@font-face{font-family:'HZSerif';font-weight:400 700;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-serif.woff') format('woff')}
+@font-face{font-family:'HZNoto';font-weight:400;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-r.woff2') format('woff2')}
+@font-face{font-family:'HZNoto';font-weight:700 900;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-b.woff2') format('woff2')}
+@font-face{font-family:'HZSerif';font-weight:400 700;font-style:normal;font-display:swap;src:url('https://jadechung-hub.github.io/balance-map/zhr/noto-serif.woff2') format('woff2')}
 
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body.hz-body{margin:0;padding:0;background:#fff}
@@ -32,6 +32,7 @@ body.hz-body{margin:0;padding:0;background:#fff}
 .hz-root :where(h1,h2,h3,h4,h5,h6,p,ul,ol,dl,dd,dt,figure,blockquote){margin:0}
 .hz-root ul,.hz-root ol{padding:0;list-style:none}
 .hz-root img,.hz-root video{display:block;max-width:100%}
+.hz-root picture{display:block}
 .hz-root a{color:inherit;text-decoration:none}
 .hz-root button{font-family:inherit;cursor:pointer;color:inherit}
 .hz-root ::selection{background:#164D34;color:#fff}

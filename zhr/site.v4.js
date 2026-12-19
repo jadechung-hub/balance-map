@@ -372,6 +372,22 @@
     $$('.hz-rv').forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  /* ---------- 7-B. 마퀴(고객사 로고) lazy 이미지 — 섹션이 다가오면 한 번에 불러오기 ---------- */
+  var mq = $('.z4-mq');
+  if (mq) {
+    var wakeMq = function () {
+      $$('img[loading="lazy"]', mq).forEach(function (im) { im.loading = 'eager'; });
+    };
+    if ('IntersectionObserver' in window) {
+      var mqio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { wakeMq(); mqio.disconnect(); } });
+      }, { rootMargin: '600px 0px' });
+      mqio.observe(mq);
+    } else {
+      window.addEventListener('load', wakeMq);
+    }
+  }
+
   /* ---------- 8. 콘텐츠 보호 (복사·드래그·소스보기 차단) ---------- */
   var block = function (e) { e.preventDefault(); return false; };
   ['contextmenu', 'copy', 'cut', 'selectstart', 'dragstart'].forEach(function (t) {

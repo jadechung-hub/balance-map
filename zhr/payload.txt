@@ -1,13 +1,14 @@
-<!-- Z-HR 인사 전문가 자격과정 1기 · v4 화이트 아키텍처 · 아임웹 코드 위젯 본문 (사이트 상단/하단 사용) · 2026-12-18 -->
-<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=16">
+<!-- Z-HR 인사 전문가 자격과정 1기 · v4 화이트 아키텍처 · 아임웹 코드 위젯 본문 (사이트 상단/하단 사용) · 2026-12-19 -->
+<link rel="stylesheet" href="https://jadechung-hub.github.io/balance-map/zhr/site.v4.css?v=17">
+<link rel="preload" as="font" type="font/woff2" href="https://jadechung-hub.github.io/balance-map/zhr/pretendard.woff2" crossorigin>
 <div class="hz-root">
 <section class="z4-hero" id="hz-top">
   <div class="z4-wrap">
     <div class="z4-ribbon">
       <div class="z4-ribbon__l">
-        <img class="z4-rbx" src="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark.png" alt="re:BOX Consulting">
+        <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark-180.webp 180w, https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark-360.webp 360w" sizes="171px"><img class="z4-rbx" src="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark.png" width="1166" height="123" alt="re:BOX Consulting" decoding="async"></picture>
         <span class="z4-x">×</span>
-        <img class="z4-kpi" src="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo.png" alt="한국인사관리협회">
+        <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo-150.webp 150w, https://jadechung-hub.github.io/balance-map/zhr/kpi_logo-300.webp 300w" sizes="144px"><img class="z4-kpi" src="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo.png" width="574" height="88" alt="한국인사관리협회" decoding="async"></picture>
         <span class="z4-ribbon__txt">공동 주최 · 공동 인증</span>
       </div>
       <div class="z4-ribbon__r">2027. 3. 5 개강 <i>·</i> 정원 15명 내외</div>
@@ -36,8 +37,8 @@
 
       <div class="z4-hero__film">
         <figure class="z4-film" id="hz-film" data-mode="loop">
-          <video id="hz-hero-video" autoplay muted playsinline loop preload="auto"
-                 poster="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_poster_light.jpg" aria-label="Z-HR 붓 Z 루프 필름">
+          <video id="hz-hero-video" autoplay muted playsinline loop preload="metadata"
+                 poster="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_poster_light-960.webp" aria-label="Z-HR 붓 Z 루프 필름">
             <source id="hz-hero-src" src="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_z_loop_light.mp4" type="video/mp4">
             브라우저가 동영상을 재생할 수 없습니다. <a href="https://jadechung-hub.github.io/balance-map/zhr/zhr_brush_z_loop_light.mp4">영상 파일 열기</a>
           </video>
@@ -976,9 +977,9 @@
           <i class="z4-dip__cnr z4-dip__cnr--br" aria-hidden="true"></i>
           <div class="z4-dip__in">
             <div class="z4-dip__brands">
-              <img class="z4-dip__rbx" src="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark.png" alt="re:BOX Consulting">
+              <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark-180.webp 180w, https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark-360.webp 360w" sizes="171px"><img class="z4-dip__rbx" src="https://jadechung-hub.github.io/balance-map/zhr/rebox_wordmark.png" width="1166" height="123" alt="re:BOX Consulting" loading="lazy" decoding="async"></picture>
               <span class="z4-dip__brands-x" aria-hidden="true">×</span>
-              <img class="z4-dip__kpi" src="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo_rgba.png" alt="한국인사관리협회">
+              <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo_rgba-150.webp 150w, https://jadechung-hub.github.io/balance-map/zhr/kpi_logo_rgba-300.webp 300w" sizes="144px"><img class="z4-dip__kpi" src="https://jadechung-hub.github.io/balance-map/zhr/kpi_logo_rgba.png" width="574" height="88" alt="한국인사관리협회" loading="lazy" decoding="async"></picture>
             </div>
             <div class="z4-dip__doc">
               <span>CERT. NO. Z-HRBP-2027-01001 · SPECIMEN</span>
@@ -1208,61 +1209,61 @@
     </div>
 
     <div class="z4-trust__forbes">
-      <img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2025.png" alt="포브스 2025 고객신뢰도 1위">
-      <img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2026.png" alt="포브스 2026 고객신뢰도 1위">
+      <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/forbes_2025-110.webp 110w, https://jadechung-hub.github.io/balance-map/zhr/forbes_2025-220.webp 220w" sizes="54px"><img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2025.png" width="1021" height="1022" alt="포브스 2025 고객신뢰도 1위" loading="lazy" decoding="async"></picture>
+      <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/forbes_2026-110.webp 110w, https://jadechung-hub.github.io/balance-map/zhr/forbes_2026-220.webp 220w" sizes="54px"><img src="https://jadechung-hub.github.io/balance-map/zhr/forbes_2026.png" width="1198" height="1218" alt="포브스 2026 고객신뢰도 1위" loading="lazy" decoding="async"></picture>
       <p><b>포브스 선정 2025 · 2026 2년 연속 고객신뢰도 1위 프리미엄 브랜드 대상</b> — HR 컨설팅 부문</p>
     </div>
 
     <div class="z4-mq" role="region" aria-label="함께한 고객사 로고">
       <div class="z4-mq__t">
-        <div class="z4-mq__g"><span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" alt="코카콜라"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" alt="삼성"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" alt="나이키"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" alt="현대자동차"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" alt="유니레버"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" alt="SK"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" alt="LG에너지솔루션"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" alt="AXA"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" alt="기아"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" alt="BD"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" alt="POSCO"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" alt="LG"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" alt="아모레퍼시픽"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" alt="SC제일은행"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" alt="롯데지주"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" alt="신세계"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" alt="올림푸스"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" alt="S-OIL"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" alt="네이버"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" alt="네이버클라우드"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" alt="한화투자증권"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" alt="신한은행"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" alt="현대모비스"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" alt="GS리테일"></span></div>
-        <div class="z4-mq__g" aria-hidden="true"><span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" alt="코카콜라"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" alt="삼성"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" alt="나이키"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" alt="현대자동차"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" alt="유니레버"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" alt="SK"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" alt="LG에너지솔루션"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" alt="AXA"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" alt="기아"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" alt="BD"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" alt="POSCO"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" alt="LG"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" alt="아모레퍼시픽"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" alt="SC제일은행"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" alt="롯데지주"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" alt="신세계"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" alt="올림푸스"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" alt="S-OIL"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" alt="네이버"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" alt="네이버클라우드"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" alt="한화투자증권"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" alt="신한은행"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" alt="현대모비스"></span>
-            <span class="z4-mq__i" style="--h:34px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" alt="GS리테일"></span></div>
+        <div class="z4-mq__g"><span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_01-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_01-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" width="556" height="209" alt="코카콜라" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_02-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_02-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" width="556" height="209" alt="삼성" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_03-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_03-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" width="556" height="209" alt="나이키" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_04-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_04-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" width="556" height="209" alt="현대자동차" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_05-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_05-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" width="556" height="209" alt="유니레버" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_06-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_06-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" width="556" height="209" alt="SK" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_07-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_07-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" width="378" height="142" alt="LG에너지솔루션" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_08-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_08-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" width="556" height="209" alt="AXA" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_09-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_09-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" width="378" height="142" alt="기아" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_10-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_10-320.webp 320w" sizes="53px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" width="496" height="283" alt="BD" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_11-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_11-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" width="556" height="209" alt="POSCO" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_12-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_12-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" width="556" height="209" alt="LG" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_13-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_13-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" width="556" height="209" alt="아모레퍼시픽" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_14-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_14-320.webp 320w" sizes="75px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" width="1483" height="593" alt="SC제일은행" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_15-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_15-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" width="1920" height="720" alt="롯데지주" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_16-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_16-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" width="556" height="209" alt="신세계" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_17-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_17-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" width="378" height="142" alt="올림푸스" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_18-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_18-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" width="556" height="209" alt="S-OIL" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_19-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_19-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" width="1112" height="417" alt="네이버" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_20-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_20-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" width="378" height="142" alt="네이버클라우드" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_21-160.webp 160w" sizes="53px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" width="203" height="115" alt="한화투자증권" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_22-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_22-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" width="556" height="209" alt="신한은행" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_23-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_23-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" width="1112" height="417" alt="현대모비스" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_24-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_24-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" width="1112" height="417" alt="GS리테일" loading="lazy" decoding="async"></picture></span></div>
+        <div class="z4-mq__g" aria-hidden="true"><span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_01-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_01-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_01.png" width="556" height="209" alt="코카콜라" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_02-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_02-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_02.png" width="556" height="209" alt="삼성" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_03-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_03-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_03.png" width="556" height="209" alt="나이키" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_04-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_04-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_04.png" width="556" height="209" alt="현대자동차" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_05-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_05-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_05.png" width="556" height="209" alt="유니레버" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_06-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_06-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_06.png" width="556" height="209" alt="SK" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_07-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_07-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_07.jpg" width="378" height="142" alt="LG에너지솔루션" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_08-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_08-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_08.png" width="556" height="209" alt="AXA" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_09-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_09-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_09.jpg" width="378" height="142" alt="기아" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_10-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_10-320.webp 320w" sizes="53px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_10.jpg" width="496" height="283" alt="BD" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_11-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_11-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_11.png" width="556" height="209" alt="POSCO" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_12-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_12-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_12.png" width="556" height="209" alt="LG" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_13-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_13-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_13.png" width="556" height="209" alt="아모레퍼시픽" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_14-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_14-320.webp 320w" sizes="75px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_14.jpg" width="1483" height="593" alt="SC제일은행" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_15-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_15-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_15.jpg" width="1920" height="720" alt="롯데지주" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_16-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_16-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_16.png" width="556" height="209" alt="신세계" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_17-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_17-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_17.png" width="378" height="142" alt="올림푸스" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_18-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_18-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_18.png" width="556" height="209" alt="S-OIL" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_19-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_19-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_19.png" width="1112" height="417" alt="네이버" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_20-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_20-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_20.png" width="378" height="142" alt="네이버클라우드" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_21-160.webp 160w" sizes="53px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_21.jpg" width="203" height="115" alt="한화투자증권" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_22-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_22-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_22.png" width="556" height="209" alt="신한은행" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_23-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_23-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_23.png" width="1112" height="417" alt="현대모비스" loading="lazy" decoding="async"></picture></span>
+            <span class="z4-mq__i" style="--h:34px"><picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/client_24-160.webp 160w, https://jadechung-hub.github.io/balance-map/zhr/client_24-320.webp 320w" sizes="80px"><img src="https://jadechung-hub.github.io/balance-map/zhr/client_24.png" width="1112" height="417" alt="GS리테일" loading="lazy" decoding="async"></picture></span></div>
       </div>
     </div>
 
@@ -1412,7 +1413,7 @@
   <div class="z4-wrap">
     <div class="z4-msg">
       <figure class="z4-msg__still hz-rv">
-        <img src="https://jadechung-hub.github.io/balance-map/zhr/message_jade_16x9.jpg" alt="리박스컨설팅 정태희 대표 인터뷰">
+        <picture><source type="image/webp" srcset="https://jadechung-hub.github.io/balance-map/zhr/message_jade_16x9-440.webp 440w, https://jadechung-hub.github.io/balance-map/zhr/message_jade_16x9-880.webp 880w" sizes="(max-width:620px) calc(100vw - 72px), 433px"><img src="https://jadechung-hub.github.io/balance-map/zhr/message_jade_16x9.jpg" width="1248" height="703" alt="리박스컨설팅 정태희 대표 인터뷰" loading="lazy" decoding="async"></picture>
         <figcaption>리박스컨설팅 정태희 대표 · 인터뷰 스틸</figcaption>
       </figure>
       <div class="z4-msg__body">
@@ -1455,4 +1456,4 @@
   </div>
 </section>
 </div>
-<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=16"></script>
+<script src="https://jadechung-hub.github.io/balance-map/zhr/site.v4.js?v=17"></script>
