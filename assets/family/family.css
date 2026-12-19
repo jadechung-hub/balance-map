@@ -1,4 +1,4 @@
-/* re:BOX Family · 멤버 9 + 글로벌 파트너 15 + AI 8 = 32인 · 한 흐름 · 2026-12-19 */
+/* re:BOX Family · 멤버 9 + 글로벌 파트너 15 = 24 (4×6) + AI 실행팀 8 (컴팩트 4×2 / 모바일 2×4) · 2026-12-19 */
 #rbx-fam-root{max-width:1080px;margin:0 auto;padding:0;color:#1a1a1a;font-family:"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 #rbx-fam-root *{box-sizing:border-box}
 #rbx-fam-root .rf-h{text-align:center;margin:0 0 46px}
@@ -25,12 +25,40 @@
 #rbx-fam-root .rf-n{font-size:18px;font-weight:700;color:#111;letter-spacing:-.3px;margin:0 0 5px;line-height:1.5}
 #rbx-fam-root .rf-n .rf-pd{font-size:13px;font-weight:600;color:#666;letter-spacing:0}
 #rbx-fam-root .rf-d{font-size:13px;font-weight:500;color:#555;line-height:1.45;min-height:38px}
+/* ── AI 실행팀 컴팩트 그리드 (사람 24인 아래 별도 블록) ── */
+#rbx-fam-root .rf-aiw{margin:56px 0 0;padding:40px 0 0;border-top:1px solid #e8e5de}
+#rbx-fam-root .rf-aih{text-align:center;margin:0 0 24px}
+#rbx-fam-root .rf-aie{display:block;font-size:12px;font-weight:800;color:#8c6d23;letter-spacing:1.2px;margin:0 0 8px}
+#rbx-fam-root .rf-ait{display:block;font-size:24px;font-weight:800;color:#111;letter-spacing:-.4px;line-height:1.3}
+#rbx-fam-root .rf-ais{display:block;font-size:14px;color:#595959;margin-top:8px;line-height:1.6}
+#rbx-fam-root .rf-g-ai{grid-template-columns:repeat(4,1fr);gap:16px}
+#rbx-fam-root .rf-g-ai .rf-c{align-items:center;padding:18px 12px 16px;text-align:center;border-top-width:3px}
+#rbx-fam-root .rf-g-ai .rf-p{width:84px;height:84px;flex:none;aspect-ratio:auto;border-radius:50%;margin:0 auto 10px}
+#rbx-fam-root .rf-g-ai .rf-i{padding:0;align-items:center;width:100%;flex:0 0 auto}
+#rbx-fam-root .rf-g-ai .rf-b{position:static;display:inline-block;background:#8c6d23;color:#fff8e6;font-size:9.5px;letter-spacing:.7px;padding:3px 8px;margin:0 0 7px}
+#rbx-fam-root .rf-g-ai .rf-r{font-size:10.5px;letter-spacing:.5px;color:#8c6d23;margin:0 0 4px;line-height:1.35}
+#rbx-fam-root .rf-g-ai .rf-n{font-size:15.5px;font-weight:700;letter-spacing:-.2px;color:#111;margin:0 0 3px;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
+#rbx-fam-root .rf-g-ai .rf-d{font-size:12.5px;font-weight:500;color:#444;line-height:1.45;min-height:0}
 @media(max-width:900px){
 #rbx-fam-root .rf-g{grid-template-columns:repeat(2,1fr)}
+#rbx-fam-root .rf-g-ai{grid-template-columns:repeat(2,1fr);gap:12px}
 #rbx-fam-root .rf-t{font-size:26px}
+#rbx-fam-root .rf-aiw{margin-top:44px;padding-top:32px}
 }
 @media(max-width:550px){
 #rbx-fam-root .rf-g{grid-template-columns:1fr}
+#rbx-fam-root .rf-g-ai{grid-template-columns:repeat(2,1fr);gap:10px}
 #rbx-fam-root .rf-t{font-size:23px}
 #rbx-fam-root .rf-h{margin-bottom:32px}
+#rbx-fam-root .rf-aiw{margin-top:36px;padding-top:28px}
+#rbx-fam-root .rf-aih{margin-bottom:16px}
+#rbx-fam-root .rf-aie{font-size:11px}
+#rbx-fam-root .rf-ait{font-size:20px}
+#rbx-fam-root .rf-ais{font-size:13px;padding:0 8px}
+#rbx-fam-root .rf-g-ai .rf-c{padding:11px 8px 10px}
+#rbx-fam-root .rf-g-ai .rf-p{width:56px;height:56px;margin-bottom:6px}
+#rbx-fam-root .rf-g-ai .rf-b{font-size:8.5px;padding:2px 6px;margin-bottom:5px;letter-spacing:.5px}
+#rbx-fam-root .rf-g-ai .rf-r{font-size:9px;letter-spacing:.3px;margin-bottom:3px}
+#rbx-fam-root .rf-g-ai .rf-n{font-size:13.5px;letter-spacing:-.3px;margin-bottom:2px}
+#rbx-fam-root .rf-g-ai .rf-d{font-size:11.5px;line-height:1.4}
 }
